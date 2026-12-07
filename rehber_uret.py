@@ -342,15 +342,77 @@ def dizin_html_uret(il_ozetleri, toplam_istasyon, toplam_yakit, toplam_sarj, top
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./rehber.css">
 <style>
-.idx-bar {{ display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }}
+.wrap {{ max-width: 920px; }}
+.idx-sticky {{
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--bg);
+  padding: 8px 0 8px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}}
+.idx-bar {{ display: flex; gap: 8px; flex-wrap: wrap; }}
 .idx-bar input {{ flex: 1; min-width: 180px; }}
 .idx-bar select {{ flex: 0 0 190px; }}
-.il-grid {{ display: flex; flex-direction: column; gap: 10px; }}
+.harf-bar {{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 8px;
+}}
+.harf-bar.hidden {{ display: none; }}
+.harf-btn {{
+  min-width: 28px;
+  height: 28px;
+  padding: 0 7px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}}
+.harf-btn:hover {{ border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }}
+.idx-meta-row {{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}}
+.idx-meta-row .sub-meta {{ margin-top: 0; }}
+.tum-ilce-btn {{
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  cursor: pointer;
+}}
+.tum-ilce-btn:hover, .tum-ilce-btn.on {{ border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }}
+.il-grid {{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  align-items: start;
+}}
+@media (min-width: 720px) {{
+  .il-grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+}}
 .il-kart {{
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 13px 14px;
+  scroll-margin-top: 136px;
+}}
+@media (max-width: 520px) {{
+  .il-kart {{ scroll-margin-top: 168px; }}
 }}
 .il-ust {{
   display: flex;
@@ -369,6 +431,28 @@ def dizin_html_uret(il_ozetleri, toplam_istasyon, toplam_yakit, toplam_sarj, top
   font-size: 12px;
   color: var(--muted);
   margin-top: 2px;
+}}
+.il-aksiyon {{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}}
+.il-ilce-btn {{
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card2);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}}
+.il-ilce-btn:hover, .il-ilce-btn[aria-expanded="true"] {{
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
 }}
 .il-git {{
   padding: 6px 12px;
@@ -401,6 +485,31 @@ def dizin_html_uret(il_ozetleri, toplam_istasyon, toplam_yakit, toplam_sarj, top
 }}
 .ilce-mini:hover {{ border-color: var(--accent); color: var(--accent); }}
 .ilce-mini.match {{ border-color: var(--gold); color: var(--gold); background: var(--gold-soft); }}
+.yukari-btn {{
+  position: fixed;
+  right: 16px;
+  bottom: 18px;
+  z-index: 50;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--card);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}}
+.yukari-btn.gorunur {{
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}}
+.yukari-btn:hover {{ background: var(--accent); color: #fff; }}
 </style>
 <script>try{{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}}catch(e){{document.documentElement.dataset.tema='dark';}}</script>
 </head>
@@ -419,23 +528,31 @@ def dizin_html_uret(il_ozetleri, toplam_istasyon, toplam_yakit, toplam_sarj, top
     <div class="sub-meta">81 il · {toplam_ilce} ilçe · {fmt(toplam_istasyon)} istasyon ({fmt(toplam_yakit)} akaryakıt · {fmt(toplam_sarj)} şarj) · {tarih}</div>
   </header>
 
-  <div class="idx-bar">
-    <input id="ara" type="search" placeholder="🔍 İl veya ilçe ara (ör. Şanlıurfa, Çankaya, Bodrum)...">
-    <select id="sirala" aria-label="Sıralama">
-      <option value="az">Alfabetik (A–Z)</option>
-      <option value="toplam">En Çok İstasyon</option>
-      <option value="yakit">En Çok Akaryakıt</option>
-      <option value="sarj">En Çok Şarj</option>
-    </select>
+  <div class="idx-sticky">
+    <div class="idx-bar">
+      <input id="ara" type="search" placeholder="🔍 İl veya ilçe ara (ör. Şanlıurfa, Çankaya, Bodrum)...">
+      <select id="sirala" aria-label="Sıralama">
+        <option value="az">Alfabetik (A–Z)</option>
+        <option value="toplam">En Çok İstasyon</option>
+        <option value="yakit">En Çok Akaryakıt</option>
+        <option value="sarj">En Çok Şarj</option>
+      </select>
+    </div>
+    <nav id="harfBar" class="harf-bar" aria-label="Harfe göre atla"></nav>
   </div>
 
-  <div id="sayac" class="sub-meta" style="margin-bottom:10px"></div>
+  <div class="idx-meta-row">
+    <div id="sayac" class="sub-meta"></div>
+    <button type="button" id="tumIlceBtn" class="tum-ilce-btn">Tüm ilçeleri aç</button>
+  </div>
   <main id="liste" class="il-grid"></main>
 
   <footer class="foot">
     ⛽ Yakıt &amp; Şarj Radarı · <a href="../">Ana Uygulamaya Dön</a> · <a href="../hakkinda.html">Hakkında</a>
   </footer>
 </div>
+
+<button type="button" id="yukariBtn" class="yukari-btn" aria-label="Yukarı çık">↑ Yukarı</button>
 
 <script id="dizin" type="application/json">{kart_verisi}</script>
 <script src="./rehber.js"></script>
@@ -449,6 +566,12 @@ def dizin_html_uret(il_ozetleri, toplam_istasyon, toplam_yakit, toplam_sarj, top
   const sir = document.getElementById("sirala");
   const liste = document.getElementById("liste");
   const sayac = document.getElementById("sayac");
+  const harfBar = document.getElementById("harfBar");
+  const tumIlceBtn = document.getElementById("tumIlceBtn");
+  const yukariBtn = document.getElementById("yukariBtn");
+
+  const acikIller = new Set();
+  let tumAcik = false;
 
   function ciz() {{
     const q = tl(ara.value.trim());
@@ -459,27 +582,108 @@ def dizin_html_uret(il_ozetleri, toplam_istasyon, toplam_yakit, toplam_sarj, top
     else f.sort((a, b) => a.il.localeCompare(b.il, "tr"));
 
     sayac.textContent = q ? `${{f.length}} il eşleşti` : `81 il · {toplam_ilce} ilçe sayfası`;
+    tumIlceBtn.classList.toggle("on", tumAcik);
+    tumIlceBtn.textContent = tumAcik ? "Tüm ilçeleri kapat" : "Tüm ilçeleri aç";
+
+    const harfGoster = sir.value === "az" && !q && f.length > 0;
+    const gorulenHarfler = [];
+    const harfSet = new Set();
+
     if (!f.length) {{
-      liste.innerHTML = `<p class="none">Eşleşen il veya ilçe bulunamadı.</p>`;
+      harfBar.classList.add("hidden");
+      harfBar.innerHTML = "";
+      liste.innerHTML = `<p class="none" style="grid-column:1/-1">Eşleşen il veya ilçe bulunamadı.</p>`;
       return;
     }}
+
     liste.innerHTML = f.map((x) => {{
-      const ilceler = x.ilceler.filter((d) => !q || tl(x.il).includes(q) || tl(d[0]).includes(q));
-      const ilceHtml = ilceler.length
+      const ilEslesme = q && tl(x.il).includes(q);
+      const ilceler = x.ilceler.filter((d) => !q || ilEslesme || tl(d[0]).includes(q));
+      const ilceEslesme = Boolean(q && !ilEslesme && ilceler.length > 0);
+      const acik = ilceler.length > 0 && (tumAcik || acikIller.has(x.il) || ilceEslesme);
+
+      let harfAttr = "";
+      if (harfGoster) {{
+        const h = x.il.charAt(0).toLocaleUpperCase("tr");
+        if (!harfSet.has(h)) {{
+          harfSet.add(h);
+          gorulenHarfler.push(h);
+          harfAttr = ` data-harf="${{esc(h)}}"`;
+        }}
+      }}
+
+      const ilceBtn = x.ilceler.length
+        ? `<button type="button" class="il-ilce-btn" data-il="${{esc(x.il)}}" aria-expanded="${{acik ? "true" : "false"}}">${{ilceler.length}} ilçe ${{acik ? "▴" : "▾"}}</button>`
+        : "";
+
+      const ilceHtml = acik
         ? `<div class="il-ilceler">${{ilceler.map((d) => `<a class="ilce-mini${{q && tl(d[0]).includes(q) ? " match" : ""}}" href="./${{esc(d[1])}}">${{esc(d[0])}} (${{(d[2] + d[3]).toLocaleString("tr")}})</a>`).join("")}}</div>`
         : "";
-      return `<section class="il-kart">
+
+      return `<section class="il-kart"${{harfAttr}}>
         <div class="il-ust">
           <div>
             <a class="il-ad" href="./${{esc(x.dosya)}}">${{esc(x.il)}}</a>
-            <div class="il-meta">${{(x.yk + x.sj).toLocaleString("tr")}} istasyon · ⛽ ${{x.yk.toLocaleString("tr")}} · ⚡ ${{x.sj.toLocaleString("tr")}}${{x.ilceler.length ? " · " + x.ilceler.length + " ilçe" : ""}}</div>
+            <div class="il-meta">${{(x.yk + x.sj).toLocaleString("tr")}} istasyon · ⛽ ${{x.yk.toLocaleString("tr")}} · ⚡ ${{x.sj.toLocaleString("tr")}}</div>
           </div>
-          <a class="il-git" href="./${{esc(x.dosya)}}">Aç →</a>
+          <div class="il-aksiyon">
+            ${{ilceBtn}}
+            <a class="il-git" href="./${{esc(x.dosya)}}">Aç →</a>
+          </div>
         </div>
         ${{ilceHtml}}
       </section>`;
     }}).join("");
+
+    if (harfGoster) {{
+      harfBar.classList.remove("hidden");
+      harfBar.innerHTML = gorulenHarfler.map((h) => `<button type="button" class="harf-btn" data-git-harf="${{esc(h)}}">${{esc(h)}}</button>`).join("");
+    }} else {{
+      harfBar.classList.add("hidden");
+      harfBar.innerHTML = "";
+    }}
   }}
+
+  liste.addEventListener("click", (e) => {{
+    const btn = e.target.closest(".il-ilce-btn");
+    if (!btn) return;
+    const il = btn.dataset.il;
+    if (!il) return;
+    if (tumAcik) {{
+      tumAcik = false;
+      ILLER.forEach((x) => {{ if (x.il !== il && x.ilceler.length) acikIller.add(x.il); }});
+      acikIller.delete(il);
+    }} else {{
+      if (acikIller.has(il)) acikIller.delete(il);
+      else acikIller.add(il);
+    }}
+    ciz();
+  }});
+
+  harfBar.addEventListener("click", (e) => {{
+    const btn = e.target.closest("[data-git-harf]");
+    if (!btn) return;
+    const target = liste.querySelector(`.il-kart[data-harf="${{CSS.escape(btn.dataset.gitHarf)}}"]`);
+    if (!target) return;
+    const sticky = document.querySelector(".idx-sticky");
+    const offset = (sticky ? sticky.getBoundingClientRect().height : 120) + 10;
+    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+    window.scrollTo({{ top: Math.max(0, top), behavior: "smooth" }});
+  }});
+
+  tumIlceBtn.addEventListener("click", () => {{
+    tumAcik = !tumAcik;
+    if (!tumAcik) acikIller.clear();
+    ciz();
+  }});
+
+  window.addEventListener("scroll", () => {{
+    yukariBtn.classList.toggle("gorunur", window.scrollY > 320);
+  }}, {{ passive: true }});
+
+  yukariBtn.addEventListener("click", () => {{
+    window.scrollTo({{ top: 0, behavior: "smooth" }});
+  }});
 
   ara.addEventListener("input", ciz);
   sir.addEventListener("change", ciz);
