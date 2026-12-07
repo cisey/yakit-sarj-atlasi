@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Kurtalan (Siirt) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Siirt Kurtalan&#x27;da 7 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Siirt-Kurtalan.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Kurtalan (Siirt) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Siirt Kurtalan&#x27;da 7 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Siirt-Kurtalan.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Kurtalan (Siirt) Akaryakıt ve Şarj İstasyonları", "description": "Siirt Kurtalan'da 7 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 9, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Bingöller Beyaz Eşya Pet. Ürün", "url": "https://www.google.com/maps/dir/?api=1&destination=37.94099,41.70964&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Kiliççioglu Ithalat Ihracat Kuyumculuk Tarim Ve Dahili", "url": "https://www.google.com/maps/dir/?api=1&destination=37.9289,41.70253&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Kurtalan", "url": "https://www.google.com/maps/dir/?api=1&destination=37.92637,41.67427&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "ElectricVehicleChargingStation", "name": "Mis Paşa Bulgur", "url": "https://www.google.com/maps/dir/?api=1&destination=37.92694,41.70279&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "ElectricVehicleChargingStation", "name": "Otogar, Kurtalan - DC", "url": "https://www.google.com/maps/dir/?api=1&destination=37.92607,41.70238&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "Özpolat Petrol Gida Tasimacilik İnsaat Tarim Hayvancilik", "url": "https://www.google.com/maps/dir/?api=1&destination=37.99225,41.67151&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "GasStation", "name": "Sosuncu Insaat Nakliye Tarim Petrol Enerji Madencilik", "url": "https://www.google.com/maps/dir/?api=1&destination=38.00534,41.77537&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "TotalEnergies KURTALAN", "url": "https://www.google.com/maps/dir/?api=1&destination=37.9519,41.7105&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "Ünnak Madencilik Petrol İnşaat Turizm Nakliyat", "url": "https://www.google.com/maps/dir/?api=1&destination=37.95812,41.71306&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Siirt.html">← Siirt</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Kurtalan · Siirt</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">9</span> istasyon · ⛽ 7 akaryakıt · ⚡ 2 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Siirt · Diğer İlçeler (5)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Siirt-Baykan.html">Baykan <span>(4)</span></a><a class="ilce-chip" href="./Siirt-Eruh.html">Eruh <span>(1)</span></a><a class="ilce-chip aktif" href="./Siirt-Kurtalan.html">Kurtalan <span>(9)</span></a><a class="ilce-chip" href="./Siirt-Merkez.html">Merkez <span>(17)</span></a><a class="ilce-chip" href="./Siirt-Tillo.html">Tillo <span>(1)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.94099,41.70964&travelmode=driving">Bingöller Beyaz Eşya Pet. Ürün</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.9289,41.70253&travelmode=driving">Kiliççioglu Ithalat Ihracat Kuyumculuk Tarim Ve Dahili</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.92637,41.67427&travelmode=driving">Kurtalan</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.92694,41.70279&travelmode=driving">Mis Paşa Bulgur</a> (GREEN SCIENCE)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.92607,41.70238&travelmode=driving">Otogar, Kurtalan - DC</a> (Otopriz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.99225,41.67151&travelmode=driving">Özpolat Petrol Gida Tasimacilik İnsaat Tarim Hayvancilik</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.00534,41.77537&travelmode=driving">Sosuncu Insaat Nakliye Tarim Petrol Enerji Madencilik</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.9519,41.7105&travelmode=driving">TotalEnergies KURTALAN</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.95812,41.71306&travelmode=driving">Ünnak Madencilik Petrol İnşaat Turizm Nakliyat</a> (Opet)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Siirt","ilce":"Kurtalan","ilDosya":"Siirt.html","U":["https://www.zeyenerji.com.tr","https://otopriz.com.tr/uyelik-ve-tarifeler"],"I":[{"t":0,"m":"AY","n":"Bingöller Beyaz Eşya Pet. Ürün","f":13,"la":37.94099,"lo":41.70964},{"t":0,"m":"KA","n":"Kiliççioglu Ithalat Ihracat Kuyumculuk Tarim Ve Dahili","f":0,"la":37.9289,"lo":41.70253},{"t":0,"m":"KA","n":"Özpolat Petrol Gida Tasimacilik İnsaat Tarim Hayvancilik","f":0,"la":37.99225,"lo":41.67151},{"t":0,"m":"KA","n":"Sosuncu Insaat Nakliye Tarim Petrol Enerji Madencilik","f":0,"la":38.00534,"lo":41.77537},{"t":0,"m":"OP","n":"Ünnak Madencilik Petrol İnşaat Turizm Nakliyat","f":5,"la":37.95812,"lo":41.71306},{"t":0,"m":"PO","n":"Kurtalan","f":0,"la":37.92637,"lo":41.67427},{"t":0,"m":"TO","n":"TotalEnergies KURTALAN","f":13,"la":37.9519,"lo":41.7105},{"t":1,"m":"GREEN SCIENCE","n":"Mis Paşa Bulgur","f":18,"la":37.92694,"lo":41.70279,"kw":120,"u":0},{"t":1,"m":"Otopriz","n":"Otogar, Kurtalan - DC","f":18,"la":37.92607,"lo":41.70238,"kw":120,"u":1}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

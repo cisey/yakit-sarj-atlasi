@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Bigadiç (Balıkesir) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Balıkesir Bigadiç&#x27;te 10 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Balikesir-Bigadic.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Bigadiç (Balıkesir) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Balıkesir Bigadiç&#x27;te 10 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Balikesir-Bigadic.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bigadiç (Balıkesir) Akaryakıt ve Şarj İstasyonları", "description": "Balıkesir Bigadiç'te 10 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 10, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Adalı", "url": "https://www.google.com/maps/dir/?api=1&destination=39.42186,28.28304&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Bigadiç", "url": "https://www.google.com/maps/dir/?api=1&destination=39.40053,28.12336&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Bigadiç", "url": "https://www.google.com/maps/dir/?api=1&destination=39.39731,28.1282&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Işıklar Köyü", "url": "https://www.google.com/maps/dir/?api=1&destination=39.41348,28.13412&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Kabakçı Pet. Un Ve Unmam. Mob.Bey.Eş.Mef.Sar.Nak", "url": "https://www.google.com/maps/dir/?api=1&destination=39.34981,28.39556&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "Kabakçı Pet. Un. Unlu Mam. Mobmef. Sar. Nak", "url": "https://www.google.com/maps/dir/?api=1&destination=39.60408,28.62527&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "GasStation", "name": "Naim Keskin", "url": "https://www.google.com/maps/dir/?api=1&destination=39.54915,28.64955&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "TotalEnergies ÇAYÜSTÜ", "url": "https://www.google.com/maps/dir/?api=1&destination=39.3778,27.9564&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "Uraslar Akr.İnş.Malz.Tar.Ürün. Yak.Mad.Otom.Yedek Parç.Paz", "url": "https://www.google.com/maps/dir/?api=1&destination=39.40147,28.1218&travelmode=driving"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "GasStation", "name": "Yurtsever Dâhili Ticaret Petrol Ürünleri Pazarlama", "url": "https://www.google.com/maps/dir/?api=1&destination=39.52239,28.01186&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Balikesir.html">← Balıkesir</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Bigadiç · Balıkesir</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">10</span> istasyon · ⛽ 10 akaryakıt · ⚡ 0 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Balıkesir · Diğer İlçeler (20)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Balikesir-Altieylul.html">Altıeylül <span>(46)</span></a><a class="ilce-chip" href="./Balikesir-Ayvalik.html">Ayvalık <span>(50)</span></a><a class="ilce-chip" href="./Balikesir-Bandirma.html">Bandırma <span>(34)</span></a><a class="ilce-chip aktif" href="./Balikesir-Bigadic.html">Bigadiç <span>(10)</span></a><a class="ilce-chip" href="./Balikesir-Burhaniye.html">Burhaniye <span>(28)</span></a><a class="ilce-chip" href="./Balikesir-Dursunbey.html">Dursunbey <span>(1)</span></a><a class="ilce-chip" href="./Balikesir-Edremit.html">Edremit <span>(60)</span></a><a class="ilce-chip" href="./Balikesir-Erdek.html">Erdek <span>(10)</span></a><a class="ilce-chip" href="./Balikesir-Gomec.html">Gömeç <span>(10)</span></a><a class="ilce-chip" href="./Balikesir-Gonen.html">Gönen <span>(18)</span></a><a class="ilce-chip" href="./Balikesir-Havran.html">Havran <span>(8)</span></a><a class="ilce-chip" href="./Balikesir-Ivrindi.html">İvrindi <span>(17)</span></a><a class="ilce-chip" href="./Balikesir-Karesi.html">Karesi <span>(58)</span></a><a class="ilce-chip" href="./Balikesir-Kepsut.html">Kepsut <span>(1)</span></a><a class="ilce-chip" href="./Balikesir-Manyas.html">Manyas <span>(6)</span></a><a class="ilce-chip" href="./Balikesir-Marmara.html">Marmara <span>(3)</span></a><a class="ilce-chip" href="./Balikesir-Merkez.html">Merkez <span>(13)</span></a><a class="ilce-chip" href="./Balikesir-Savastepe.html">Savaştepe <span>(4)</span></a><a class="ilce-chip" href="./Balikesir-Sindirgi.html">Sındırgı <span>(4)</span></a><a class="ilce-chip" href="./Balikesir-Susurluk.html">Susurluk <span>(29)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.42186,28.28304&travelmode=driving">Adalı</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.40053,28.12336&travelmode=driving">Bigadiç</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.39731,28.1282&travelmode=driving">Bigadiç</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.41348,28.13412&travelmode=driving">Işıklar Köyü</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.34981,28.39556&travelmode=driving">Kabakçı Pet. Un Ve Unmam. Mob.Bey.Eş.Mef.Sar.Nak</a> (Sunpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.60408,28.62527&travelmode=driving">Kabakçı Pet. Un. Unlu Mam. Mobmef. Sar. Nak</a> (Sunpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.54915,28.64955&travelmode=driving">Naim Keskin</a> (Sunpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.3778,27.9564&travelmode=driving">TotalEnergies ÇAYÜSTÜ</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.40147,28.1218&travelmode=driving">Uraslar Akr.İnş.Malz.Tar.Ürün. Yak.Mad.Otom.Yedek Parç.Paz</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.52239,28.01186&travelmode=driving">Yurtsever Dâhili Ticaret Petrol Ürünleri Pazarlama</a> (Kadoil)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Balıkesir","ilce":"Bigadiç","ilDosya":"Balikesir.html","U":[],"I":[{"t":0,"m":"KA","n":"Yurtsever Dâhili Ticaret Petrol Ürünleri Pazarlama","f":0,"la":39.52239,"lo":28.01186},{"t":0,"m":"OP","n":"Uraslar Akr.İnş.Malz.Tar.Ürün. Yak.Mad.Otom.Yedek Parç.Paz","f":5,"la":39.40147,"lo":28.1218},{"t":0,"m":"PO","n":"Adalı","f":0,"la":39.42186,"lo":28.28304},{"t":0,"m":"PO","n":"Bigadiç","f":0,"la":39.40053,"lo":28.12336},{"t":0,"m":"PO","n":"Bigadiç","f":0,"la":39.39731,"lo":28.1282},{"t":0,"m":"PO","n":"Işıklar Köyü","f":0,"la":39.41348,"lo":28.13412},{"t":0,"m":"SU","n":"Naim Keskin","f":0,"la":39.54915,"lo":28.64955},{"t":0,"m":"SU","n":"Kabakçı Pet. Un. Unlu Mam. Mobmef. Sar. Nak","f":0,"la":39.60408,"lo":28.62527},{"t":0,"m":"SU","n":"Kabakçı Pet. Un Ve Unmam. Mob.Bey.Eş.Mef.Sar.Nak","f":0,"la":39.34981,"lo":28.39556},{"t":0,"m":"TO","n":"TotalEnergies ÇAYÜSTÜ","f":13,"la":39.3778,"lo":27.9564}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

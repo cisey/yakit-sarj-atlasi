@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Çan (Çanakkale) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Çanakkale Çan&#x27;da 9 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Canakkale-Can.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Çan (Çanakkale) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Çanakkale Çan&#x27;da 9 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Canakkale-Can.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Çan (Çanakkale) Akaryakıt ve Şarj İstasyonları", "description": "Çanakkale Çan'da 9 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 11, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Çan", "url": "https://www.google.com/maps/dir/?api=1&destination=40.02871,27.05565&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Çan", "url": "https://www.google.com/maps/dir/?api=1&destination=40.03189,27.06093&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Çan İstiklal", "url": "https://www.google.com/maps/dir/?api=1&destination=40.03799,27.07591&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Derenti", "url": "https://www.google.com/maps/dir/?api=1&destination=40.00249,27.06383&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Mirap Uluslararası Nakliyat Tu Oto.Akaryakıt", "url": "https://www.google.com/maps/dir/?api=1&destination=40.03686,27.07539&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "ElectricVehicleChargingStation", "name": "Otojet - TotalEnergies Ventus Petrol", "url": "https://www.google.com/maps/dir/?api=1&destination=40.02817,27.04663&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "GasStation", "name": "TotalEnergies ÇAN", "url": "https://www.google.com/maps/dir/?api=1&destination=40.02827,27.05473&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "TotalEnergies İSTİKLAL", "url": "https://www.google.com/maps/dir/?api=1&destination=40.03107,27.06077&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "ElectricVehicleChargingStation", "name": "TP, Meşe Akaryakıt, Çanakkale", "url": "https://www.google.com/maps/dir/?api=1&destination=40.02817,27.04663&travelmode=driving"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "GasStation", "name": "TRA Enerji", "url": "https://www.google.com/maps/dir/?api=1&destination=40.00308,27.03454&travelmode=driving"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "GasStation", "name": "Vedat Kayrakakaryakıt Ticareti Nakliye", "url": "https://www.google.com/maps/dir/?api=1&destination=39.96954,27.02272&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Canakkale.html">← Çanakkale</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Çan · Çanakkale</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">11</span> istasyon · ⛽ 9 akaryakıt · ⚡ 2 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Çanakkale · Diğer İlçeler (12)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Canakkale-Ayvacik.html">Ayvacık <span>(31)</span></a><a class="ilce-chip" href="./Canakkale-Bayramic.html">Bayramiç <span>(5)</span></a><a class="ilce-chip" href="./Canakkale-Biga.html">Biga <span>(16)</span></a><a class="ilce-chip" href="./Canakkale-Bozcaada.html">Bozcaada <span>(3)</span></a><a class="ilce-chip aktif" href="./Canakkale-Can.html">Çan <span>(11)</span></a><a class="ilce-chip" href="./Canakkale-Eceabat.html">Eceabat <span>(4)</span></a><a class="ilce-chip" href="./Canakkale-Ezine.html">Ezine <span>(17)</span></a><a class="ilce-chip" href="./Canakkale-Gelibolu.html">Gelibolu <span>(25)</span></a><a class="ilce-chip" href="./Canakkale-Gokceada.html">Gökçeada <span>(5)</span></a><a class="ilce-chip" href="./Canakkale-Lapseki.html">Lapseki <span>(15)</span></a><a class="ilce-chip" href="./Canakkale-Merkez.html">Merkez <span>(58)</span></a><a class="ilce-chip" href="./Canakkale-Yenice.html">Yenice <span>(7)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.02871,27.05565&travelmode=driving">Çan</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.03189,27.06093&travelmode=driving">Çan</a> (Shell)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.03799,27.07591&travelmode=driving">Çan İstiklal</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.00249,27.06383&travelmode=driving">Derenti</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.03686,27.07539&travelmode=driving">Mirap Uluslararası Nakliyat Tu Oto.Akaryakıt</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.02817,27.04663&travelmode=driving">Otojet - TotalEnergies Ventus Petrol</a> (Otojet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.02827,27.05473&travelmode=driving">TotalEnergies ÇAN</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.03107,27.06077&travelmode=driving">TotalEnergies İSTİKLAL</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.02817,27.04663&travelmode=driving">TP, Meşe Akaryakıt, Çanakkale</a> (Eşarj)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.00308,27.03454&travelmode=driving">TRA Enerji</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.96954,27.02272&travelmode=driving">Vedat Kayrakakaryakıt Ticareti Nakliye</a> (Sunpet)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Çanakkale","ilce":"Çan","ilDosya":"Canakkale.html","U":["https://www.oto-jet.com.tr/fiyatlarimiz.html","https://esarj.com/tarifeler"],"I":[{"t":0,"m":"AY","n":"TRA Enerji","f":13,"la":40.00308,"lo":27.03454},{"t":0,"m":"OP","n":"Mirap Uluslararası Nakliyat Tu Oto.Akaryakıt","f":5,"la":40.03686,"lo":27.07539},{"t":0,"m":"PO","n":"Çan","f":0,"la":40.02871,"lo":27.05565},{"t":0,"m":"PO","n":"Çan İstiklal","f":0,"la":40.03799,"lo":27.07591},{"t":0,"m":"PO","n":"Derenti","f":0,"la":40.00249,"lo":27.06383},{"t":0,"m":"SH","n":"Çan","f":12,"la":40.03189,"lo":27.06093},{"t":0,"m":"SU","n":"Vedat Kayrakakaryakıt Ticareti Nakliye","f":0,"la":39.96954,"lo":27.02272},{"t":0,"m":"TO","n":"TotalEnergies İSTİKLAL","f":9,"la":40.03107,"lo":27.06077},{"t":0,"m":"TO","n":"TotalEnergies ÇAN","f":8,"la":40.02827,"lo":27.05473},{"t":1,"m":"Otojet","n":"Otojet - TotalEnergies Ventus Petrol","f":18,"la":40.02817,"lo":27.04663,"kw":90,"u":0},{"t":1,"m":"Eşarj","n":"TP, Meşe Akaryakıt, Çanakkale","f":18,"la":40.02817,"lo":27.04663,"kw":60,"u":1}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Finike (Antalya) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Antalya Finike&#x27;de 8 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Antalya-Finike.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Finike (Antalya) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Antalya Finike&#x27;de 8 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Antalya-Finike.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Finike (Antalya) Akaryakıt ve Şarj İstasyonları", "description": "Antalya Finike'de 8 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 9, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "ElectricVehicleChargingStation", "name": "CV Charging-Yücel İnşaat Apt", "url": "https://www.google.com/maps/dir/?api=1&destination=36.31076,30.14275&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Finike", "url": "https://www.google.com/maps/dir/?api=1&destination=36.30126,30.1425&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "İncirağaç", "url": "https://www.google.com/maps/dir/?api=1&destination=36.31468,30.15941&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Menevşelik", "url": "https://www.google.com/maps/dir/?api=1&destination=36.34533,30.12829&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Sadık Eser", "url": "https://www.google.com/maps/dir/?api=1&destination=36.45237,30.13151&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "Sahilkent", "url": "https://www.google.com/maps/dir/?api=1&destination=36.31623,30.21214&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "GasStation", "name": "Tek-Pet Petrol Ürünleri Ticareti Ve Dinlenme Tesisleri İsletmeciligi Turizm Sanayi Ve Ticaret Limited Sirketi-3", "url": "https://www.google.com/maps/dir/?api=1&destination=36.3647,30.1512&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "TotalEnergies FİNİKE", "url": "https://www.google.com/maps/dir/?api=1&destination=36.3282,30.16134&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "TotalEnergies SAHİLKENT", "url": "https://www.google.com/maps/dir/?api=1&destination=36.31549,30.22572&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Antalya.html">← Antalya</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Finike · Antalya</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">9</span> istasyon · ⛽ 8 akaryakıt · ⚡ 1 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Antalya · Diğer İlçeler (18)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Antalya-Akseki.html">Akseki <span>(5)</span></a><a class="ilce-chip" href="./Antalya-Aksu.html">Aksu <span>(45)</span></a><a class="ilce-chip" href="./Antalya-Alanya.html">Alanya <span>(114)</span></a><a class="ilce-chip" href="./Antalya-Demre.html">Demre <span>(7)</span></a><a class="ilce-chip" href="./Antalya-Dosemealti.html">Döşemealtı <span>(51)</span></a><a class="ilce-chip" href="./Antalya-Elmali.html">Elmalı <span>(15)</span></a><a class="ilce-chip aktif" href="./Antalya-Finike.html">Finike <span>(9)</span></a><a class="ilce-chip" href="./Antalya-Gazipasa.html">Gazipaşa <span>(13)</span></a><a class="ilce-chip" href="./Antalya-Kas.html">Kaş <span>(21)</span></a><a class="ilce-chip" href="./Antalya-Kemer.html">Kemer <span>(67)</span></a><a class="ilce-chip" href="./Antalya-Kepez.html">Kepez <span>(91)</span></a><a class="ilce-chip" href="./Antalya-Konyaalti.html">Konyaaltı <span>(54)</span></a><a class="ilce-chip" href="./Antalya-Korkuteli.html">Korkuteli <span>(16)</span></a><a class="ilce-chip" href="./Antalya-Kumluca.html">Kumluca <span>(31)</span></a><a class="ilce-chip" href="./Antalya-Manavgat.html">Manavgat <span>(125)</span></a><a class="ilce-chip" href="./Antalya-Merkez.html">Merkez <span>(36)</span></a><a class="ilce-chip" href="./Antalya-Muratpasa.html">Muratpaşa <span>(145)</span></a><a class="ilce-chip" href="./Antalya-Serik.html">Serik <span>(70)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.31076,30.14275&travelmode=driving">CV Charging-Yücel İnşaat Apt</a> (CHARGING VEHICLES CV)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.30126,30.1425&travelmode=driving">Finike</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.31468,30.15941&travelmode=driving">İncirağaç</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.34533,30.12829&travelmode=driving">Menevşelik</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.45237,30.13151&travelmode=driving">Sadık Eser</a> (M Oil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.31623,30.21214&travelmode=driving">Sahilkent</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.3647,30.1512&travelmode=driving">Tek-Pet Petrol Ürünleri Ticareti Ve Dinlenme Tesisleri İsletmeciligi Turizm Sanayi Ve Ticaret Limited Sirketi-3</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.3282,30.16134&travelmode=driving">TotalEnergies FİNİKE</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.31549,30.22572&travelmode=driving">TotalEnergies SAHİLKENT</a> (Total)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Antalya","ilce":"Finike","ilDosya":"Antalya.html","U":["https://cv-charging.com/tr/elektrikli-arac-sarj-istasyonu"],"I":[{"t":0,"m":"KA","n":"Tek-Pet Petrol Ürünleri Ticareti Ve Dinlenme Tesisleri İsletmeciligi Turizm Sanayi Ve Ticaret Limited Sirketi-3","f":0,"la":36.3647,"lo":30.1512},{"t":0,"m":"MO","n":"Sadık Eser","f":0,"la":36.45237,"lo":30.13151},{"t":0,"m":"PO","n":"Finike","f":0,"la":36.30126,"lo":30.1425},{"t":0,"m":"PO","n":"İncirağaç","f":0,"la":36.31468,"lo":30.15941},{"t":0,"m":"PO","n":"Menevşelik","f":0,"la":36.34533,"lo":30.12829},{"t":0,"m":"PO","n":"Sahilkent","f":0,"la":36.31623,"lo":30.21214},{"t":0,"m":"TO","n":"TotalEnergies FİNİKE","f":13,"la":36.3282,"lo":30.16134},{"t":0,"m":"TO","n":"TotalEnergies SAHİLKENT","f":0,"la":36.31549,"lo":30.22572},{"t":1,"m":"CHARGING VEHICLES CV","n":"CV Charging-Yücel İnşaat Apt","f":34,"la":36.31076,"lo":30.14275,"kw":22,"u":0}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

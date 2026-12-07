@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Bayındır (İzmir) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="İzmir Bayındır&#x27;de 7 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Izmir-Bayindir.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Bayındır (İzmir) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="İzmir Bayındır&#x27;de 7 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Izmir-Bayindir.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bayındır (İzmir) Akaryakıt ve Şarj İstasyonları", "description": "İzmir Bayındır'de 7 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 7, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Bayındır Batı", "url": "https://www.google.com/maps/dir/?api=1&destination=38.19225,27.5341&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Bayındır Doğu", "url": "https://www.google.com/maps/dir/?api=1&destination=38.21459,27.65956&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Bayındır Hatay", "url": "https://www.google.com/maps/dir/?api=1&destination=38.21741,27.63791&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Çağpet Petrol ve Petrol Ürünleri Tu Gıda Nakliyat Dan.San.veTic", "url": "https://www.google.com/maps/dir/?api=1&destination=38.18197,27.48998&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Fırınlı", "url": "https://www.google.com/maps/dir/?api=1&destination=38.20248,27.60784&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "TotalEnergies BAYINDIR", "url": "https://www.google.com/maps/dir/?api=1&destination=38.20821,27.62433&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "GasStation", "name": "Y-Eren Petrol Ve Petrol Ür.Taş Oto. Gıda Tur.İnş.Ta.San.Ve Ti", "url": "https://www.google.com/maps/dir/?api=1&destination=38.18215,27.47678&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Izmir.html">← İzmir</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Bayındır · İzmir</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">7</span> istasyon · ⛽ 7 akaryakıt · ⚡ 0 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 İzmir · Diğer İlçeler (31)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Izmir-Aliaga.html">Aliağa <span>(27)</span></a><a class="ilce-chip" href="./Izmir-Balcova.html">Balçova <span>(25)</span></a><a class="ilce-chip aktif" href="./Izmir-Bayindir.html">Bayındır <span>(7)</span></a><a class="ilce-chip" href="./Izmir-Bayrakli.html">Bayraklı <span>(21)</span></a><a class="ilce-chip" href="./Izmir-Bergama.html">Bergama <span>(24)</span></a><a class="ilce-chip" href="./Izmir-Beydag.html">Beydağ <span>(5)</span></a><a class="ilce-chip" href="./Izmir-Bornova.html">Bornova <span>(91)</span></a><a class="ilce-chip" href="./Izmir-Buca.html">Buca <span>(20)</span></a><a class="ilce-chip" href="./Izmir-Cesme.html">Çeşme <span>(63)</span></a><a class="ilce-chip" href="./Izmir-Cigli.html">Çiğli <span>(27)</span></a><a class="ilce-chip" href="./Izmir-Dikili.html">Dikili <span>(18)</span></a><a class="ilce-chip" href="./Izmir-Foca.html">Foça <span>(4)</span></a><a class="ilce-chip" href="./Izmir-Gaziemir.html">Gaziemir <span>(43)</span></a><a class="ilce-chip" href="./Izmir-Guzelbahce.html">Güzelbahçe <span>(21)</span></a><a class="ilce-chip" href="./Izmir-Karabaglar.html">Karabağlar <span>(15)</span></a><a class="ilce-chip" href="./Izmir-Karaburun.html">Karaburun <span>(4)</span></a><a class="ilce-chip" href="./Izmir-Karsiyaka.html">Karşıyaka <span>(31)</span></a><a class="ilce-chip" href="./Izmir-Kemalpasa.html">Kemalpaşa <span>(39)</span></a><a class="ilce-chip" href="./Izmir-Kinik.html">Kınık <span>(7)</span></a><a class="ilce-chip" href="./Izmir-Kiraz.html">Kiraz <span>(2)</span></a><a class="ilce-chip" href="./Izmir-Konak.html">Konak <span>(50)</span></a><a class="ilce-chip" href="./Izmir-Menderes.html">Menderes <span>(25)</span></a><a class="ilce-chip" href="./Izmir-Menemen.html">Menemen <span>(39)</span></a><a class="ilce-chip" href="./Izmir-Merkez.html">Merkez <span>(8)</span></a><a class="ilce-chip" href="./Izmir-Narlidere.html">Narlıdere <span>(17)</span></a><a class="ilce-chip" href="./Izmir-Odemis.html">Ödemiş <span>(18)</span></a><a class="ilce-chip" href="./Izmir-Seferihisar.html">Seferihisar <span>(15)</span></a><a class="ilce-chip" href="./Izmir-Selcuk.html">Selçuk <span>(16)</span></a><a class="ilce-chip" href="./Izmir-Tire.html">Tire <span>(16)</span></a><a class="ilce-chip" href="./Izmir-Torbali.html">Torbalı <span>(39)</span></a><a class="ilce-chip" href="./Izmir-Urla.html">Urla <span>(28)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.19225,27.5341&travelmode=driving">Bayındır Batı</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.21459,27.65956&travelmode=driving">Bayındır Doğu</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.21741,27.63791&travelmode=driving">Bayındır Hatay</a> (Shell)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.18197,27.48998&travelmode=driving">Çağpet Petrol ve Petrol Ürünleri Tu Gıda Nakliyat Dan.San.veTic</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.20248,27.60784&travelmode=driving">Fırınlı</a> (Shell)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.20821,27.62433&travelmode=driving">TotalEnergies BAYINDIR</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.18215,27.47678&travelmode=driving">Y-Eren Petrol Ve Petrol Ür.Taş Oto. Gıda Tur.İnş.Ta.San.Ve Ti</a> (Opet)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"İzmir","ilce":"Bayındır","ilDosya":"Izmir.html","U":[],"I":[{"t":0,"m":"AY","n":"Çağpet Petrol ve Petrol Ürünleri Tu Gıda Nakliyat Dan.San.veTic","f":13,"la":38.18197,"lo":27.48998},{"t":0,"m":"OP","n":"Y-Eren Petrol Ve Petrol Ür.Taş Oto. Gıda Tur.İnş.Ta.San.Ve Ti","f":5,"la":38.18215,"lo":27.47678},{"t":0,"m":"PO","n":"Bayındır Batı","f":0,"la":38.19225,"lo":27.5341},{"t":0,"m":"PO","n":"Bayındır Doğu","f":0,"la":38.21459,"lo":27.65956},{"t":0,"m":"SH","n":"Fırınlı","f":4,"la":38.20248,"lo":27.60784},{"t":0,"m":"SH","n":"Bayındır Hatay","f":12,"la":38.21741,"lo":27.63791},{"t":0,"m":"TO","n":"TotalEnergies BAYINDIR","f":13,"la":38.20821,"lo":27.62433}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Merkez (Van) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Van Merkez&#x27;de 10 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Van-Merkez.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Merkez (Van) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Van Merkez&#x27;de 10 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Van-Merkez.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Merkez (Van) Akaryakıt ve Şarj İstasyonları", "description": "Van Merkez'de 10 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 10, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Doğu Petrol Ür. Paz", "url": "https://www.google.com/maps/dir/?api=1&destination=38.49435,43.37095&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Eraslan Akaryakıt Restaurant Taş. Tur", "url": "https://www.google.com/maps/dir/?api=1&destination=38.46889,43.34739&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Eyyup Demiradam", "url": "https://www.google.com/maps/dir/?api=1&destination=38.49658,44.31606&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Haskaya Akar.Loj.İnş.Gıd.Vetur", "url": "https://www.google.com/maps/dir/?api=1&destination=38.49983,43.37219&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Kardeşler Pet. Ürün. Ve Turz", "url": "https://www.google.com/maps/dir/?api=1&destination=38.51598,43.37174&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "Şentav Petrol Tarım Ürünleri G İth. İhr. Tic. Ve Sa", "url": "https://www.google.com/maps/dir/?api=1&destination=38.4893,43.3919&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "GasStation", "name": "Uğursan Akaryakıt Nak", "url": "https://www.google.com/maps/dir/?api=1&destination=38.50736,43.37955&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "Van", "url": "https://www.google.com/maps/dir/?api=1&destination=38.50146,43.37347&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "Van Havaalanı", "url": "https://www.google.com/maps/dir/?api=1&destination=38.46875,43.34813&travelmode=driving"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "GasStation", "name": "Van Üniversite", "url": "https://www.google.com/maps/dir/?api=1&destination=38.55598,43.31656&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Van.html">← Van</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Merkez · Van</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">10</span> istasyon · ⛽ 10 akaryakıt · ⚡ 0 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Van · Diğer İlçeler (12)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Van-Bahcesaray.html">Bahçesaray <span>(1)</span></a><a class="ilce-chip" href="./Van-Baskale.html">Başkale <span>(2)</span></a><a class="ilce-chip" href="./Van-Caldiran.html">Çaldıran <span>(2)</span></a><a class="ilce-chip" href="./Van-Edremit.html">Edremit <span>(18)</span></a><a class="ilce-chip" href="./Van-Ercis.html">Erciş <span>(19)</span></a><a class="ilce-chip" href="./Van-Gevas.html">Gevaş <span>(9)</span></a><a class="ilce-chip" href="./Van-Gurpinar.html">Gürpınar <span>(7)</span></a><a class="ilce-chip" href="./Van-Ipekyolu.html">İpekyolu <span>(21)</span></a><a class="ilce-chip aktif" href="./Van-Merkez.html">Merkez <span>(10)</span></a><a class="ilce-chip" href="./Van-Muradiye.html">Muradiye <span>(8)</span></a><a class="ilce-chip" href="./Van-Ozalp.html">Özalp <span>(3)</span></a><a class="ilce-chip" href="./Van-Tusba.html">Tuşba <span>(19)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.49435,43.37095&travelmode=driving">Doğu Petrol Ür. Paz</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.46889,43.34739&travelmode=driving">Eraslan Akaryakıt Restaurant Taş. Tur</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.49658,44.31606&travelmode=driving">Eyyup Demiradam</a> (Alpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.49983,43.37219&travelmode=driving">Haskaya Akar.Loj.İnş.Gıd.Vetur</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.51598,43.37174&travelmode=driving">Kardeşler Pet. Ürün. Ve Turz</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.4893,43.3919&travelmode=driving">Şentav Petrol Tarım Ürünleri G İth. İhr. Tic. Ve Sa</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.50736,43.37955&travelmode=driving">Uğursan Akaryakıt Nak</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.50146,43.37347&travelmode=driving">Van</a> (Shell)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.46875,43.34813&travelmode=driving">Van Havaalanı</a> (Shell)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.55598,43.31656&travelmode=driving">Van Üniversite</a> (Shell)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Van","ilce":"Merkez","ilDosya":"Van.html","U":[],"I":[{"t":0,"m":"AL","n":"Eyyup Demiradam","f":0,"la":38.49658,"lo":44.31606},{"t":0,"m":"AY","n":"Doğu Petrol Ür. Paz","f":13,"la":38.49435,"lo":43.37095},{"t":0,"m":"AY","n":"Uğursan Akaryakıt Nak","f":13,"la":38.50736,"lo":43.37955},{"t":0,"m":"OP","n":"Kardeşler Pet. Ürün. Ve Turz","f":5,"la":38.51598,"lo":43.37174},{"t":0,"m":"OP","n":"Eraslan Akaryakıt Restaurant Taş. Tur","f":5,"la":38.46889,"lo":43.34739},{"t":0,"m":"OP","n":"Şentav Petrol Tarım Ürünleri G İth. İhr. Tic. Ve Sa","f":5,"la":38.4893,"lo":43.3919},{"t":0,"m":"OP","n":"Haskaya Akar.Loj.İnş.Gıd.Vetur","f":5,"la":38.49983,"lo":43.37219},{"t":0,"m":"SH","n":"Van Havaalanı","f":4,"la":38.46875,"lo":43.34813},{"t":0,"m":"SH","n":"Van","f":4,"la":38.50146,"lo":43.37347},{"t":0,"m":"SH","n":"Van Üniversite","f":6,"la":38.55598,"lo":43.31656}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

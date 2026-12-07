@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Maçka (Trabzon) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Trabzon Maçka&#x27;da 7 akaryakıt istasyonu ve 3 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Trabzon-Macka.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Maçka (Trabzon) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Trabzon Maçka&#x27;da 7 akaryakıt istasyonu ve 3 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Trabzon-Macka.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Maçka (Trabzon) Akaryakıt ve Şarj İstasyonları", "description": "Trabzon Maçka'da 7 akaryakıt istasyonu ve 3 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 10, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Adıgüzel Petrol Ürün.Tic.Nak.Ltd.Şt", "url": "https://www.google.com/maps/dir/?api=1&destination=40.87364,39.68425&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Cevahiroglu Yapi Ve İnsaat Taahhüt", "url": "https://www.google.com/maps/dir/?api=1&destination=40.87937,39.69627&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Esıroğlu Petrol Ofısı", "url": "https://www.google.com/maps/dir/?api=1&destination=40.86148,39.68028&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "İpekyolu Petrol Ürünleri Turizm", "url": "https://www.google.com/maps/dir/?api=1&destination=40.80871,39.60092&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "ElectricVehicleChargingStation", "name": "İvme Otel", "url": "https://www.google.com/maps/dir/?api=1&destination=40.80726,39.61656&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "Koçhan Petrol İnşaat Hafriyat Nakliyat Temizlik Hizmetleri", "url": "https://www.google.com/maps/dir/?api=1&destination=40.81204,39.61272&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "ElectricVehicleChargingStation", "name": "Macar Taşı Hotel", "url": "https://www.google.com/maps/dir/?api=1&destination=40.81422,39.61066&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "Maçka", "url": "https://www.google.com/maps/dir/?api=1&destination=40.81363,39.61142&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "Ör-Pet Petrol -2 Turz.Taş.İnş", "url": "https://www.google.com/maps/dir/?api=1&destination=40.85952,39.68262&travelmode=driving"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "ElectricVehicleChargingStation", "name": "Valide Sultan Sofrası", "url": "https://www.google.com/maps/dir/?api=1&destination=40.81422,39.61066&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Trabzon.html">← Trabzon</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Maçka · Trabzon</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">10</span> istasyon · ⛽ 7 akaryakıt · ⚡ 3 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Trabzon · Diğer İlçeler (15)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Trabzon-Akcaabat.html">Akçaabat <span>(34)</span></a><a class="ilce-chip" href="./Trabzon-Arakli.html">Araklı <span>(15)</span></a><a class="ilce-chip" href="./Trabzon-Arsin.html">Arsin <span>(10)</span></a><a class="ilce-chip" href="./Trabzon-Besikduzu.html">Beşikdüzü <span>(4)</span></a><a class="ilce-chip" href="./Trabzon-Carsibasi.html">Çarşıbaşı <span>(5)</span></a><a class="ilce-chip" href="./Trabzon-Caykara.html">Çaykara <span>(12)</span></a><a class="ilce-chip" href="./Trabzon-Dernekpazari.html">Dernekpazarı <span>(1)</span></a><a class="ilce-chip aktif" href="./Trabzon-Macka.html">Maçka <span>(10)</span></a><a class="ilce-chip" href="./Trabzon-Merkez.html">Merkez <span>(13)</span></a><a class="ilce-chip" href="./Trabzon-Of.html">Of <span>(14)</span></a><a class="ilce-chip" href="./Trabzon-Ortahisar.html">Ortahisar <span>(62)</span></a><a class="ilce-chip" href="./Trabzon-Surmene.html">Sürmene <span>(7)</span></a><a class="ilce-chip" href="./Trabzon-Tonya.html">Tonya <span>(2)</span></a><a class="ilce-chip" href="./Trabzon-Vakfikebir.html">Vakfıkebir <span>(9)</span></a><a class="ilce-chip" href="./Trabzon-Yomra.html">Yomra <span>(15)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.87364,39.68425&travelmode=driving">Adıgüzel Petrol Ürün.Tic.Nak.Ltd.Şt</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.87937,39.69627&travelmode=driving">Cevahiroglu Yapi Ve İnsaat Taahhüt</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.86148,39.68028&travelmode=driving">Esıroğlu Petrol Ofısı</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.80871,39.60092&travelmode=driving">İpekyolu Petrol Ürünleri Turizm</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.80726,39.61656&travelmode=driving">İvme Otel</a> (WAT)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.81204,39.61272&travelmode=driving">Koçhan Petrol İnşaat Hafriyat Nakliyat Temizlik Hizmetleri</a> (Alpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.81422,39.61066&travelmode=driving">Macar Taşı Hotel</a> (Trugo)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.81363,39.61142&travelmode=driving">Maçka</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.85952,39.68262&travelmode=driving">Ör-Pet Petrol -2 Turz.Taş.İnş</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.81422,39.61066&travelmode=driving">Valide Sultan Sofrası</a> (VOLTRUN)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Trabzon","ilce":"Maçka","ilDosya":"Trabzon.html","U":["https://www.trugo.com.tr/price","https://www.voltrun.com/voltrun-uyelik-tarife/","https://www.watmobilite.com/cozumler/kamusal-alanlar#guncel-fiyat-ve-tarifeler"],"I":[{"t":0,"m":"AL","n":"Koçhan Petrol İnşaat Hafriyat Nakliyat Temizlik Hizmetleri","f":0,"la":40.81204,"lo":39.61272},{"t":0,"m":"AY","n":"Adıgüzel Petrol Ürün.Tic.Nak.Ltd.Şt","f":13,"la":40.87364,"lo":39.68425},{"t":0,"m":"AY","n":"İpekyolu Petrol Ürünleri Turizm","f":13,"la":40.80871,"lo":39.60092},{"t":0,"m":"AY","n":"Ör-Pet Petrol -2 Turz.Taş.İnş","f":13,"la":40.85952,"lo":39.68262},{"t":0,"m":"KA","n":"Cevahiroglu Yapi Ve İnsaat Taahhüt","f":0,"la":40.87937,"lo":39.69627},{"t":0,"m":"PO","n":"Esıroğlu Petrol Ofısı","f":0,"la":40.86148,"lo":39.68028},{"t":0,"m":"PO","n":"Maçka","f":0,"la":40.81363,"lo":39.61142},{"t":1,"m":"Trugo","n":"Macar Taşı Hotel","f":2,"la":40.81422,"lo":39.61066,"u":0},{"t":1,"m":"VOLTRUN","n":"Valide Sultan Sofrası","f":34,"la":40.81422,"lo":39.61066,"u":1},{"t":1,"m":"WAT","n":"İvme Otel","f":18,"la":40.80726,"lo":39.61656,"kw":120,"u":2}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

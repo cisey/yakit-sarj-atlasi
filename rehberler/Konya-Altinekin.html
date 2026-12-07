@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Altınekin (Konya) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Konya Altınekin&#x27;de 7 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Konya-Altinekin.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Altınekin (Konya) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Konya Altınekin&#x27;de 7 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Konya-Altinekin.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Altınekin (Konya) Akaryakıt ve Şarj İstasyonları", "description": "Konya Altınekin'de 7 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 8, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Altınekin", "url": "https://www.google.com/maps/dir/?api=1&destination=38.30989,32.85001&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Ceranoğlu Petrol Ürün. Nak.Taah", "url": "https://www.google.com/maps/dir/?api=1&destination=38.32548,32.72769&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Dere Petrol Tarim ve Motorlu Araçlar", "url": "https://www.google.com/maps/dir/?api=1&destination=38.41161,32.88706&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Mehmet Ayan Petrol Tarım Hay.Pazarlamasan", "url": "https://www.google.com/maps/dir/?api=1&destination=38.24763,33.09286&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Poçan Petrol", "url": "https://www.google.com/maps/dir/?api=1&destination=38.30731,32.86915&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "ElectricVehicleChargingStation", "name": "Poçan Petrol Aytemiz", "url": "https://www.google.com/maps/dir/?api=1&destination=37.87464,32.49316&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "GasStation", "name": "TotalEnergies ALTINEKİN", "url": "https://www.google.com/maps/dir/?api=1&destination=38.30942,32.8573&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "Tömekler Petrol Ürünleri Nakliye Traktör Ve Tarim Aletleri Sanayi Ve Ticaret Limited Sirketi-2", "url": "https://www.google.com/maps/dir/?api=1&destination=38.35568,33.1035&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Konya.html">← Konya</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Altınekin · Konya</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">8</span> istasyon · ⛽ 7 akaryakıt · ⚡ 1 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Konya · Diğer İlçeler (24)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Konya-Aksehir.html">Akşehir <span>(16)</span></a><a class="ilce-chip aktif" href="./Konya-Altinekin.html">Altınekin <span>(8)</span></a><a class="ilce-chip" href="./Konya-Beysehir.html">Beyşehir <span>(26)</span></a><a class="ilce-chip" href="./Konya-Bozkir.html">Bozkır <span>(6)</span></a><a class="ilce-chip" href="./Konya-Cihanbeyli.html">Cihanbeyli <span>(19)</span></a><a class="ilce-chip" href="./Konya-Celtik.html">Çeltik <span>(7)</span></a><a class="ilce-chip" href="./Konya-Cumra.html">Çumra <span>(14)</span></a><a class="ilce-chip" href="./Konya-Doganhisar.html">Doğanhisar <span>(5)</span></a><a class="ilce-chip" href="./Konya-Eregli.html">Ereğli <span>(59)</span></a><a class="ilce-chip" href="./Konya-Guneysinir.html">Güneysınır <span>(1)</span></a><a class="ilce-chip" href="./Konya-Hadim.html">Hadim <span>(1)</span></a><a class="ilce-chip" href="./Konya-Huyuk.html">Hüyük <span>(3)</span></a><a class="ilce-chip" href="./Konya-Ilgin.html">Ilgın <span>(10)</span></a><a class="ilce-chip" href="./Konya-Kadinhani.html">Kadınhanı <span>(6)</span></a><a class="ilce-chip" href="./Konya-Karapinar.html">Karapınar <span>(18)</span></a><a class="ilce-chip" href="./Konya-Karatay.html">Karatay <span>(87)</span></a><a class="ilce-chip" href="./Konya-Kulu.html">Kulu <span>(21)</span></a><a class="ilce-chip" href="./Konya-Meram.html">Meram <span>(56)</span></a><a class="ilce-chip" href="./Konya-Merkez.html">Merkez <span>(1)</span></a><a class="ilce-chip" href="./Konya-Sarayonu.html">Sarayönü <span>(14)</span></a><a class="ilce-chip" href="./Konya-Selcuklu.html">Selçuklu <span>(146)</span></a><a class="ilce-chip" href="./Konya-Seydisehir.html">Seydişehir <span>(18)</span></a><a class="ilce-chip" href="./Konya-Tuzlukcu.html">Tuzlukçu <span>(1)</span></a><a class="ilce-chip" href="./Konya-Yunak.html">Yunak <span>(8)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.30989,32.85001&travelmode=driving">Altınekin</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.32548,32.72769&travelmode=driving">Ceranoğlu Petrol Ürün. Nak.Taah</a> (Sunpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.41161,32.88706&travelmode=driving">Dere Petrol Tarim ve Motorlu Araçlar</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.24763,33.09286&travelmode=driving">Mehmet Ayan Petrol Tarım Hay.Pazarlamasan</a> (Sunpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.30731,32.86915&travelmode=driving">Poçan Petrol</a> (Alpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.87464,32.49316&travelmode=driving">Poçan Petrol Aytemiz</a> (Trugo)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.30942,32.8573&travelmode=driving">TotalEnergies ALTINEKİN</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=38.35568,33.1035&travelmode=driving">Tömekler Petrol Ürünleri Nakliye Traktör Ve Tarim Aletleri Sanayi Ve Ticaret Limited Sirketi-2</a> (Kadoil)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Konya","ilce":"Altınekin","ilDosya":"Konya.html","U":["https://www.trugo.com.tr/price"],"I":[{"t":0,"m":"AL","n":"Poçan Petrol","f":0,"la":38.30731,"lo":32.86915},{"t":0,"m":"KA","n":"Dere Petrol Tarim ve Motorlu Araçlar","f":0,"la":38.41161,"lo":32.88706},{"t":0,"m":"KA","n":"Tömekler Petrol Ürünleri Nakliye Traktör Ve Tarim Aletleri Sanayi Ve Ticaret Limited Sirketi-2","f":0,"la":38.35568,"lo":33.1035},{"t":0,"m":"PO","n":"Altınekin","f":0,"la":38.30989,"lo":32.85001},{"t":0,"m":"SU","n":"Ceranoğlu Petrol Ürün. Nak.Taah","f":0,"la":38.32548,"lo":32.72769},{"t":0,"m":"SU","n":"Mehmet Ayan Petrol Tarım Hay.Pazarlamasan","f":0,"la":38.24763,"lo":33.09286},{"t":0,"m":"TO","n":"TotalEnergies ALTINEKİN","f":1,"la":38.30942,"lo":32.8573},{"t":1,"m":"Trugo","n":"Poçan Petrol Aytemiz","f":18,"la":37.87464,"lo":32.49316,"u":0}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

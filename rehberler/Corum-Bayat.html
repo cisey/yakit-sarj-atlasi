@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Bayat (Çorum) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Çorum Bayat&#x27;ta 1 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Corum-Bayat.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Bayat (Çorum) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Çorum Bayat&#x27;ta 1 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Corum-Bayat.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Bayat (Çorum) Akaryakıt ve Şarj İstasyonları", "description": "Çorum Bayat'ta 1 akaryakıt istasyonu ve 0 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 1, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Üngör Akaryakıt", "url": "https://www.google.com/maps/dir/?api=1&destination=40.639,34.27134&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Corum.html">← Çorum</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Bayat · Çorum</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">1</span> istasyon · ⛽ 1 akaryakıt · ⚡ 0 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Çorum · Diğer İlçeler (9)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Corum-Alaca.html">Alaca <span>(7)</span></a><a class="ilce-chip aktif" href="./Corum-Bayat.html">Bayat <span>(1)</span></a><a class="ilce-chip" href="./Corum-Iskilip.html">İskilip <span>(6)</span></a><a class="ilce-chip" href="./Corum-Kargi.html">Kargı <span>(6)</span></a><a class="ilce-chip" href="./Corum-Mecitozu.html">Mecitözü <span>(2)</span></a><a class="ilce-chip" href="./Corum-Merkez.html">Merkez <span>(68)</span></a><a class="ilce-chip" href="./Corum-Oguzlar.html">Oğuzlar <span>(1)</span></a><a class="ilce-chip" href="./Corum-Osmancik.html">Osmancık <span>(17)</span></a><a class="ilce-chip" href="./Corum-Sungurlu.html">Sungurlu <span>(17)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.639,34.27134&travelmode=driving">Üngör Akaryakıt</a> (M Oil)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Çorum","ilce":"Bayat","ilDosya":"Corum.html","U":[],"I":[{"t":0,"m":"MO","n":"Üngör Akaryakıt","f":1,"la":40.639,"lo":34.27134}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

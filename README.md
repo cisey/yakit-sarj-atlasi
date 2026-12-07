@@ -11,6 +11,7 @@ Türkiye'deki **16.997 akaryakıt ve elektrikli araç şarj istasyonunu** (**8.4
 - **🧭 Önümde:** Gittiğin yönü algılar, sadece önünde kalan istasyonları gösterir. Yön, yaklaşık 30 metre ilerleyince bulunur.
 - **🛣️ Güzergâh (yol üstü radar):** Nereye gideceğini yaz, yolun ±1/2/3 km'sindeki istasyonları sırayla ve "kaç km ileride" bilgisiyle listeler. Yolun sağında mı solunda mı olduğunu da yazar. Marka veya özellik seçersen (örneğin sadece LPG veya DC hızlı şarj), o özelliğin 60 km'den uzun süre bulunmadığı yerleri ⚠️ ile uyarır. Konum açıksa geçtiğin istasyonlar listeden düşer.
 - **🔍 Keşfet:** Konumdan bağımsız arama. İl ve ilçe seç, istasyon adı/il/ilçe/marka yaz; marka ve özellik filtreleriyle birlikte çalışır. Seçime uyan LPG / şarj / market / yıkama sayısını gösterir. Harita görünümü istasyonları kümeleyerek (yakınlaştırdıkça açılır) tüm Türkiye'yi gösterir.
+- **📚 81 İl & 900 İlçe Sayfaları (`rehberler/`):** Üst soldaki **☰** açılır menüsünden tüm illere ve ilçelere özel sabit sayfalara doğrudan ulaşabilir, il/ilçe bazında yakıt & şarj istasyonlarını filtreleyip haritada görebilirsin.
 - **Yön oku:** Her istasyonun yanındaki ok, istasyonun sana göre nerede kaldığını gösterir (önünde, sağında, solunda, arkanda).
 - **Tahmini varış:** Hızın 10 km/s'in üzerindeyse istasyona kaç dakikada varacağını yazar.
 - **Yol tarifi:** Tek dokunuşla Google Haritalar'da navigasyon başlatır.
@@ -46,6 +47,8 @@ Konum izni vermek istemezsen **"🗺️ Haritadan Nokta Seç"** ile haritada bir
 | `istasyonlar_sarj.json` | 170 ağdaki 8.536 elektrikli şarj noktasının listesi; DC/AC, kW ve tarife bağlantısı içerir (~1,6 MB ham / ~249 KB gzip). |
 | `sw.js`, `manifest.webmanifest`, `icon-*.png` | Çevrimdışı çalışma ve ana ekrana ekleme için gerekli PWA dosyaları. |
 | `hakkinda.html` | Uygulama içi açıklama sayfası. |
+| `rehberler/` | 81 il ve 900 ilçe için bağımsız akaryakıt & şarj sayfası, il/ilçe dizini (`index.html`), `dizin.json`, ortak `rehber.css` ve `rehber.js`. |
+| `rehber_uret.py` | `istasyonlar_yakit.json` ve `istasyonlar_sarj.json` verisinden `rehberler/`, `sitemap.xml` ve `robots.txt` dosyalarını üreten betik. |
 | `temizle_ilce.py` | İl/ilçe adlarını resmi listeye göre normalize eden, boş il/ilçeleri en yakın istasyonlardan tamamlayan ve tekrar/hatalı kayıtları temizleyen veri hazırlama betiği. |
 | `LICENSE` | MIT açık kaynak lisansı. |
 

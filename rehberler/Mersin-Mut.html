@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Mut (Mersin) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Mersin Mut&#x27;ta 10 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Mersin-Mut.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Mut (Mersin) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Mersin Mut&#x27;ta 10 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Mersin-Mut.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Mut (Mersin) Akaryakıt ve Şarj İstasyonları", "description": "Mersin Mut'ta 10 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 12, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Aydın Petrol Kol.Şti-Mehmet Gürsel", "url": "https://www.google.com/maps/dir/?api=1&destination=36.68606,33.4088&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Hasin Dag", "url": "https://www.google.com/maps/dir/?api=1&destination=36.70421,33.40123&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Hasin Dag - Sunpet Petrol(Mut)", "url": "https://www.google.com/maps/dir/?api=1&destination=36.64587,33.43147&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "ElectricVehicleChargingStation", "name": "Karacaoğlan Parkı Mut Belediye Başkanlığı", "url": "https://www.google.com/maps/dir/?api=1&destination=36.64538,33.4371&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Köserlerli", "url": "https://www.google.com/maps/dir/?api=1&destination=36.55645,33.44675&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "Mut", "url": "https://www.google.com/maps/dir/?api=1&destination=36.64079,33.44197&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "ElectricVehicleChargingStation", "name": "Mutuna Zeytinyağı", "url": "https://www.google.com/maps/dir/?api=1&destination=36.68818,33.40101&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "Sertavul", "url": "https://www.google.com/maps/dir/?api=1&destination=36.88475,33.27869&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "Şöförler Odası", "url": "https://www.google.com/maps/dir/?api=1&destination=36.62993,33.44688&travelmode=driving"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "GasStation", "name": "Taşeli Akaryakıt İnşaat Nakliy Gıda Turizm", "url": "https://www.google.com/maps/dir/?api=1&destination=36.62268,33.44328&travelmode=driving"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "GasStation", "name": "Tunç Tem Petrol Sanayive", "url": "https://www.google.com/maps/dir/?api=1&destination=36.62112,33.44293&travelmode=driving"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "GasStation", "name": "Ufuk Petrolcülük Limited Şirke", "url": "https://www.google.com/maps/dir/?api=1&destination=36.67407,33.42194&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Mersin.html">← Mersin</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Mut · Mersin</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">12</span> istasyon · ⛽ 10 akaryakıt · ⚡ 2 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Mersin · Diğer İlçeler (13)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Mersin-Akdeniz.html">Akdeniz <span>(50)</span></a><a class="ilce-chip" href="./Mersin-Anamur.html">Anamur <span>(11)</span></a><a class="ilce-chip" href="./Mersin-Bozyazi.html">Bozyazı <span>(9)</span></a><a class="ilce-chip" href="./Mersin-Camliyayla.html">Çamlıyayla <span>(1)</span></a><a class="ilce-chip" href="./Mersin-Erdemli.html">Erdemli <span>(39)</span></a><a class="ilce-chip" href="./Mersin-Gulnar.html">Gülnar <span>(4)</span></a><a class="ilce-chip" href="./Mersin-Merkez.html">Merkez <span>(17)</span></a><a class="ilce-chip" href="./Mersin-Mezitli.html">Mezitli <span>(32)</span></a><a class="ilce-chip aktif" href="./Mersin-Mut.html">Mut <span>(12)</span></a><a class="ilce-chip" href="./Mersin-Silifke.html">Silifke <span>(29)</span></a><a class="ilce-chip" href="./Mersin-Tarsus.html">Tarsus <span>(57)</span></a><a class="ilce-chip" href="./Mersin-Toroslar.html">Toroslar <span>(22)</span></a><a class="ilce-chip" href="./Mersin-Yenisehir.html">Yenişehir <span>(61)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.68606,33.4088&travelmode=driving">Aydın Petrol Kol.Şti-Mehmet Gürsel</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.70421,33.40123&travelmode=driving">Hasin Dag</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.64587,33.43147&travelmode=driving">Hasin Dag - Sunpet Petrol(Mut)</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.64538,33.4371&travelmode=driving">Karacaoğlan Parkı Mut Belediye Başkanlığı</a> (ŞarjMatik)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.55645,33.44675&travelmode=driving">Köserlerli</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.64079,33.44197&travelmode=driving">Mut</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.68818,33.40101&travelmode=driving">Mutuna Zeytinyağı</a> (POWERŞARJ)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.88475,33.27869&travelmode=driving">Sertavul</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.62993,33.44688&travelmode=driving">Şöförler Odası</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.62268,33.44328&travelmode=driving">Taşeli Akaryakıt İnşaat Nakliy Gıda Turizm</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.62112,33.44293&travelmode=driving">Tunç Tem Petrol Sanayive</a> (Sunpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=36.67407,33.42194&travelmode=driving">Ufuk Petrolcülük Limited Şirke</a> (Sunpet)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Mersin","ilce":"Mut","ilDosya":"Mersin.html","U":["https://www.sarjmatik.com.tr/ChargingPrices/","https://powersarj.com/urunler/"],"I":[{"t":0,"m":"AY","n":"Aydın Petrol Kol.Şti-Mehmet Gürsel","f":13,"la":36.68606,"lo":33.4088},{"t":0,"m":"KA","n":"Hasin Dag - Sunpet Petrol(Mut)","f":0,"la":36.64587,"lo":33.43147},{"t":0,"m":"KA","n":"Hasin Dag","f":0,"la":36.70421,"lo":33.40123},{"t":0,"m":"OP","n":"Taşeli Akaryakıt İnşaat Nakliy Gıda Turizm","f":7,"la":36.62268,"lo":33.44328},{"t":0,"m":"PO","n":"Köserlerli","f":0,"la":36.55645,"lo":33.44675},{"t":0,"m":"PO","n":"Mut","f":0,"la":36.64079,"lo":33.44197},{"t":0,"m":"PO","n":"Sertavul","f":0,"la":36.88475,"lo":33.27869},{"t":0,"m":"PO","n":"Şöförler Odası","f":0,"la":36.62993,"lo":33.44688},{"t":0,"m":"SU","n":"Tunç Tem Petrol Sanayive","f":0,"la":36.62112,"lo":33.44293},{"t":0,"m":"SU","n":"Ufuk Petrolcülük Limited Şirke","f":0,"la":36.67407,"lo":33.42194},{"t":1,"m":"ŞarjMatik","n":"Karacaoğlan Parkı Mut Belediye Başkanlığı","f":34,"la":36.64538,"lo":33.4371,"kw":3,"u":0},{"t":1,"m":"POWERŞARJ","n":"Mutuna Zeytinyağı","f":18,"la":36.68818,"lo":33.40101,"u":1}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

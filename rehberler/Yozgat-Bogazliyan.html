@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Boğazlıyan (Yozgat) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Yozgat Boğazlıyan&#x27;da 8 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Yozgat-Bogazliyan.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Boğazlıyan (Yozgat) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Yozgat Boğazlıyan&#x27;da 8 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Yozgat-Bogazliyan.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Boğazlıyan (Yozgat) Akaryakıt ve Şarj İstasyonları", "description": "Yozgat Boğazlıyan'da 8 akaryakıt istasyonu ve 1 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 9, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Ali Yalçı", "url": "https://www.google.com/maps/dir/?api=1&destination=39.21199,35.00566&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "GasStation", "name": "Boğazlıyan", "url": "https://www.google.com/maps/dir/?api=1&destination=39.47275,35.09634&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Boğazlıyan Çıkışı", "url": "https://www.google.com/maps/dir/?api=1&destination=39.2068,35.2392&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Coşarlar Tarım Ürün.Mobilya Temizlik", "url": "https://www.google.com/maps/dir/?api=1&destination=39.17656,35.23541&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Durmazlar Tarım -2 Ürn.Hayv.Gıd. Akr.Turz.İnş.Paz.Tic.San.Ltd.Ş", "url": "https://www.google.com/maps/dir/?api=1&destination=39.1881,35.2441&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "Kayseri Asfaltı Yozgat", "url": "https://www.google.com/maps/dir/?api=1&destination=39.16867,35.23007&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "ElectricVehicleChargingStation", "name": "Opet Coşarlar Petrol", "url": "https://www.google.com/maps/dir/?api=1&destination=39.19367,35.24683&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "Sinirli Sorumlu Bogazliyan Karayolu Yük Tasima Kooperatifi", "url": "https://www.google.com/maps/dir/?api=1&destination=39.17411,35.23329&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "Turudu Duru Petrol Tarim Ürünleri Ve Hayvancilik İnsaat Mobilya Otomotiv Turizm Nakliye Zirai Alet Lokanta", "url": "https://www.google.com/maps/dir/?api=1&destination=39.21023,35.23831&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Yozgat.html">← Yozgat</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Boğazlıyan · Yozgat</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">9</span> istasyon · ⛽ 8 akaryakıt · ⚡ 1 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Yozgat · Diğer İlçeler (12)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Yozgat-Akdagmadeni.html">Akdağmadeni <span>(7)</span></a><a class="ilce-chip" href="./Yozgat-Aydincik.html">Aydıncık <span>(2)</span></a><a class="ilce-chip aktif" href="./Yozgat-Bogazliyan.html">Boğazlıyan <span>(9)</span></a><a class="ilce-chip" href="./Yozgat-Candir.html">Çandır <span>(1)</span></a><a class="ilce-chip" href="./Yozgat-Cayiralan.html">Çayıralan <span>(4)</span></a><a class="ilce-chip" href="./Yozgat-Cekerek.html">Çekerek <span>(2)</span></a><a class="ilce-chip" href="./Yozgat-Kadisehri.html">Kadışehri <span>(4)</span></a><a class="ilce-chip" href="./Yozgat-Merkez.html">Merkez <span>(25)</span></a><a class="ilce-chip" href="./Yozgat-Sarikaya.html">Sarıkaya <span>(6)</span></a><a class="ilce-chip" href="./Yozgat-Sorgun.html">Sorgun <span>(25)</span></a><a class="ilce-chip" href="./Yozgat-Sefaatli.html">Şefaatli <span>(3)</span></a><a class="ilce-chip" href="./Yozgat-Yerkoy.html">Yerköy <span>(13)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.21199,35.00566&travelmode=driving">Ali Yalçı</a> (Sunpet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.47275,35.09634&travelmode=driving">Boğazlıyan</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.2068,35.2392&travelmode=driving">Boğazlıyan Çıkışı</a> (Shell)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.17656,35.23541&travelmode=driving">Coşarlar Tarım Ürün.Mobilya Temizlik</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.1881,35.2441&travelmode=driving">Durmazlar Tarım -2 Ürn.Hayv.Gıd. Akr.Turz.İnş.Paz.Tic.San.Ltd.Ş</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.16867,35.23007&travelmode=driving">Kayseri Asfaltı Yozgat</a> (Shell)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.19367,35.24683&travelmode=driving">Opet Coşarlar Petrol</a> (WAT)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.17411,35.23329&travelmode=driving">Sinirli Sorumlu Bogazliyan Karayolu Yük Tasima Kooperatifi</a> (Kadoil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=39.21023,35.23831&travelmode=driving">Turudu Duru Petrol Tarim Ürünleri Ve Hayvancilik İnsaat Mobilya Otomotiv Turizm Nakliye Zirai Alet Lokanta</a> (Kadoil)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Yozgat","ilce":"Boğazlıyan","ilDosya":"Yozgat.html","U":["https://www.watmobilite.com/cozumler/kamusal-alanlar#guncel-fiyat-ve-tarifeler"],"I":[{"t":0,"m":"AY","n":"Durmazlar Tarım -2 Ürn.Hayv.Gıd. Akr.Turz.İnş.Paz.Tic.San.Ltd.Ş","f":13,"la":39.1881,"lo":35.2441},{"t":0,"m":"KA","n":"Sinirli Sorumlu Bogazliyan Karayolu Yük Tasima Kooperatifi","f":0,"la":39.17411,"lo":35.23329},{"t":0,"m":"KA","n":"Turudu Duru Petrol Tarim Ürünleri Ve Hayvancilik İnsaat Mobilya Otomotiv Turizm Nakliye Zirai Alet Lokanta","f":0,"la":39.21023,"lo":35.23831},{"t":0,"m":"OP","n":"Coşarlar Tarım Ürün.Mobilya Temizlik","f":15,"la":39.17656,"lo":35.23541},{"t":0,"m":"PO","n":"Boğazlıyan","f":0,"la":39.47275,"lo":35.09634},{"t":0,"m":"SH","n":"Boğazlıyan Çıkışı","f":6,"la":39.2068,"lo":35.2392},{"t":0,"m":"SH","n":"Kayseri Asfaltı Yozgat","f":12,"la":39.16867,"lo":35.23007},{"t":0,"m":"SU","n":"Ali Yalçı","f":0,"la":39.21199,"lo":35.00566},{"t":1,"m":"WAT","n":"Opet Coşarlar Petrol","f":18,"la":39.19367,"lo":35.24683,"kw":120,"u":0}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Kavak (Samsun) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Samsun Kavak&#x27;ta 7 akaryakıt istasyonu ve 4 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Samsun-Kavak.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Kavak (Samsun) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Samsun Kavak&#x27;ta 7 akaryakıt istasyonu ve 4 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Samsun-Kavak.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Kavak (Samsun) Akaryakıt ve Şarj İstasyonları", "description": "Samsun Kavak'ta 7 akaryakıt istasyonu ve 4 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 11, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "ElectricVehicleChargingStation", "name": "Ceylan Petrol", "url": "https://www.google.com/maps/dir/?api=1&destination=41.0689,36.03656&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "ElectricVehicleChargingStation", "name": "Eflin Petrol", "url": "https://www.google.com/maps/dir/?api=1&destination=41.06821,36.01521&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "ElectricVehicleChargingStation", "name": "Eflin Petrol", "url": "https://www.google.com/maps/dir/?api=1&destination=41.06853,36.01477&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Kavak", "url": "https://www.google.com/maps/dir/?api=1&destination=41.13867,36.12389&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Kavak Çakallı", "url": "https://www.google.com/maps/dir/?api=1&destination=41.17504,36.11403&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "GasStation", "name": "Muradiye Kalafat", "url": "https://www.google.com/maps/dir/?api=1&destination=41.06967,36.03478&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "GasStation", "name": "Orpet Enerji Yatırım İmalat Pazarlama", "url": "https://www.google.com/maps/dir/?api=1&destination=41.07005,36.03048&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "Topçam Petrol Kavak", "url": "https://www.google.com/maps/dir/?api=1&destination=41.23036,35.96833&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "TotalEnergies BAYRAK", "url": "https://www.google.com/maps/dir/?api=1&destination=41.08175,36.07406&travelmode=driving"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "GasStation", "name": "TotalEnergies KAVAK", "url": "https://www.google.com/maps/dir/?api=1&destination=41.05779,35.96996&travelmode=driving"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "ElectricVehicleChargingStation", "name": "Turkish Oil Kavak IMC Petrol", "url": "https://www.google.com/maps/dir/?api=1&destination=41.18355,36.08359&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Samsun.html">← Samsun</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Kavak · Samsun</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">11</span> istasyon · ⛽ 7 akaryakıt · ⚡ 4 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Samsun · Diğer İlçeler (16)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Samsun-19-Mayis.html">19 Mayıs <span>(11)</span></a><a class="ilce-chip" href="./Samsun-Alacam.html">Alaçam <span>(9)</span></a><a class="ilce-chip" href="./Samsun-Atakum.html">Atakum <span>(48)</span></a><a class="ilce-chip" href="./Samsun-Bafra.html">Bafra <span>(23)</span></a><a class="ilce-chip" href="./Samsun-Canik.html">Canik <span>(18)</span></a><a class="ilce-chip" href="./Samsun-Carsamba.html">Çarşamba <span>(34)</span></a><a class="ilce-chip" href="./Samsun-Havza.html">Havza <span>(15)</span></a><a class="ilce-chip" href="./Samsun-Ilkadim.html">İlkadım <span>(34)</span></a><a class="ilce-chip aktif" href="./Samsun-Kavak.html">Kavak <span>(11)</span></a><a class="ilce-chip" href="./Samsun-Ladik.html">Ladik <span>(5)</span></a><a class="ilce-chip" href="./Samsun-Merkez.html">Merkez <span>(5)</span></a><a class="ilce-chip" href="./Samsun-Salipazari.html">Salıpazarı <span>(3)</span></a><a class="ilce-chip" href="./Samsun-Tekkekoy.html">Tekkeköy <span>(36)</span></a><a class="ilce-chip" href="./Samsun-Terme.html">Terme <span>(19)</span></a><a class="ilce-chip" href="./Samsun-Vezirkopru.html">Vezirköprü <span>(9)</span></a><a class="ilce-chip" href="./Samsun-Yakakent.html">Yakakent <span>(3)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.0689,36.03656&travelmode=driving">Ceylan Petrol</a> (3a)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.06821,36.01521&travelmode=driving">Eflin Petrol</a> (SHARZ.NET)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.06853,36.01477&travelmode=driving">Eflin Petrol</a> (Oncharge)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.13867,36.12389&travelmode=driving">Kavak</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.17504,36.11403&travelmode=driving">Kavak Çakallı</a> (Shell)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.06967,36.03478&travelmode=driving">Muradiye Kalafat</a> (M Oil)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.07005,36.03048&travelmode=driving">Orpet Enerji Yatırım İmalat Pazarlama</a> (Opet)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.23036,35.96833&travelmode=driving">Topçam Petrol Kavak</a> (TPPD)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.08175,36.07406&travelmode=driving">TotalEnergies BAYRAK</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.05779,35.96996&travelmode=driving">TotalEnergies KAVAK</a> (Total)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.18355,36.08359&travelmode=driving">Turkish Oil Kavak IMC Petrol</a> (Zes)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Samsun","ilce":"Kavak","ilDosya":"Samsun.html","U":["https://3asarj.com/uyelik-ve-tarifeler/","https://sharz.net/tr","https://www.oncharge.net","https://zes.net/sarj-istasyonlari"],"I":[{"t":0,"m":"MO","n":"Muradiye Kalafat","f":1,"la":41.06967,"lo":36.03478},{"t":0,"m":"OP","n":"Orpet Enerji Yatırım İmalat Pazarlama","f":13,"la":41.07005,"lo":36.03048},{"t":0,"m":"PO","n":"Kavak","f":0,"la":41.13867,"lo":36.12389},{"t":0,"m":"SH","n":"Kavak Çakallı","f":12,"la":41.17504,"lo":36.11403},{"t":0,"m":"TO","n":"TotalEnergies KAVAK","f":13,"la":41.05779,"lo":35.96996},{"t":0,"m":"TO","n":"TotalEnergies BAYRAK","f":5,"la":41.08175,"lo":36.07406},{"t":0,"m":"TP","n":"Topçam Petrol Kavak","f":0,"la":41.23036,"lo":35.96833},{"t":1,"m":"3a","n":"Ceylan Petrol","f":34,"la":41.0689,"lo":36.03656,"kw":22,"u":0},{"t":1,"m":"SHARZ.NET","n":"Eflin Petrol","f":2,"la":41.06821,"lo":36.01521,"u":1},{"t":1,"m":"Oncharge","n":"Eflin Petrol","f":18,"la":41.06853,"lo":36.01477,"kw":120,"u":2},{"t":1,"m":"Zes","n":"Turkish Oil Kavak IMC Petrol","f":34,"la":41.18355,"lo":36.08359,"kw":22,"u":3}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

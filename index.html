@@ -13,8 +13,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-:root{--bg:#0b0f17;--card:#141b29;--card2:#1b2434;--line:rgba(255,255,255,.1);--text:#f8fafc;--muted:#94a3b8;--accent:#38bdf8;--accent-soft:rgba(56,189,248,.16);--gold:#fbbf24;--green:#34d399}
-html[data-tema="light"]{color-scheme:light;--bg:#f3f4f6;--card:#fff;--card2:#f8fafc;--line:rgba(15,23,42,.12);--text:#111827;--muted:#5b6678;--accent:#0284c7;--accent-soft:rgba(2,132,199,.12);--gold:#d97706;--green:#059669}
+:root{--bg:#0b0f17;--card:#141b29;--card2:#1b2434;--line:rgba(255,255,255,.1);--text:#f8fafc;--muted:#94a3b8;--accent:#38bdf8;--accent-soft:rgba(56,189,248,.16);--gold:#fbbf24;--gold-soft:rgba(251,191,36,.14);--green:#34d399}
+html[data-tema="light"]{color-scheme:light;--bg:#f3f4f6;--card:#fff;--card2:#f8fafc;--line:rgba(15,23,42,.12);--text:#111827;--muted:#5b6678;--accent:#0284c7;--accent-soft:rgba(2,132,199,.12);--gold:#d97706;--gold-soft:rgba(217,119,6,.1);--green:#059669}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.45;min-height:100vh;-webkit-font-smoothing:antialiased}
 .kap{max-width:680px;margin:0 auto;padding:14px 12px 56px}
@@ -59,6 +59,46 @@ html:not([data-tema="light"]) #map .leaflet-tile-pane{filter:grayscale(85%) inve
 .uyr{background:rgba(251,191,36,.13);color:var(--text)}
 #modSeg button{font-size:12.5px;padding:10px 2px;white-space:nowrap}
 .yon{font-size:12.5px;color:var(--muted);margin:0 2px 10px}
+.ust-sol{display:flex;align-items:center;gap:8px;min-width:0}
+.nav-menu-btn{display:inline-flex;align-items:center;justify-content:center;min-width:36px;padding:6px 10px;font-size:15px;font-weight:700;color:var(--text)}
+.nav-menu-btn:hover{border-color:var(--accent);color:var(--accent)}
+.nav-drawer{position:fixed;inset:0;z-index:1200;pointer-events:none;visibility:hidden;transition:visibility .22s}
+.nav-drawer.open{pointer-events:auto;visibility:visible}
+.nav-drawer-backdrop{position:absolute;inset:0;background:rgba(2,6,23,.56);opacity:0;transition:opacity .22s ease}
+.nav-drawer.open .nav-drawer-backdrop{opacity:1}
+.nav-drawer-panel{position:absolute;top:0;left:0;bottom:0;width:min(340px,88vw);max-width:100%;background:var(--bg);border-right:1px solid var(--line);box-shadow:4px 0 28px rgba(0,0,0,.35);display:flex;flex-direction:column;transform:translateX(-100%);transition:transform .22s cubic-bezier(.22,1,.36,1);padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);overflow-x:hidden}
+.nav-drawer.open .nav-drawer-panel{transform:translateX(0)}
+.nav-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line);flex-shrink:0}
+.nav-brand{display:flex;align-items:center;gap:7px;font-size:15.5px;font-weight:800;color:var(--text)}
+.nav-close{width:32px;height:32px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);font-size:14px;font-weight:700;cursor:pointer}
+.nav-close:hover{color:var(--text);border-color:var(--accent)}
+.nav-drawer-body{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:12px 14px 20px;display:flex;flex-direction:column;gap:10px}
+.nav-primary-link{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent);border-radius:12px;padding:11px 13px;text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;font-size:13.5px}
+.nav-primary-link small{font-weight:600;font-size:11.5px;opacity:.9;white-space:nowrap}
+.nav-context-slot{display:flex}
+.nav-context-link{width:100%;background:var(--gold-soft);color:var(--gold);border:1px solid var(--gold);border-radius:10px;padding:9px 12px;text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;font-size:13px}
+.nav-section-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-top:2px}
+.nav-quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.nav-quick-btn{min-height:36px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:12.5px;font-weight:600;text-align:left;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+.nav-quick-btn:hover{border-color:var(--accent);color:var(--accent)}
+.nav-search-wrap{position:relative;display:flex;align-items:center}
+.nav-search-icon{position:absolute;left:11px;font-size:13px;pointer-events:none}
+#navGuideSearch{width:100%;min-height:38px;padding:7px 32px 7px 31px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:13px;background:var(--card);color:var(--text);outline:none}
+#navGuideSearch:focus{border-color:var(--accent)}
+.nav-clear{position:absolute;right:8px;border:0;background:none;color:var(--muted);font-size:13px;font-weight:700;cursor:pointer;padding:4px}
+.nav-guide-list{display:flex;flex-direction:column;gap:4px}
+.nav-prov-item{border:1px solid var(--line);border-radius:10px;background:var(--card);overflow:hidden}
+.nav-prov-row{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.nav-prov-link{flex:1;min-width:0;padding:8px 10px;text-decoration:none;color:var(--text);font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.nav-prov-link:hover{background:var(--card2);color:var(--accent)}
+.nav-cnt{font-size:11px;font-weight:600;color:var(--muted);background:var(--card2);padding:1px 7px;border-radius:999px;flex-shrink:0}
+.nav-prov-toggle{min-width:48px;min-height:36px;padding:0 8px;border:none;border-left:1px solid var(--line);background:transparent;color:var(--muted);font-size:11.5px;font-weight:600;cursor:pointer;flex-shrink:0}
+.nav-prov-toggle:hover{background:var(--card2);color:var(--text)}
+.nav-dist-list{display:flex;flex-wrap:wrap;gap:5px;padding:8px 10px 10px;border-top:1px solid var(--line);background:var(--card2)}
+.nav-dist-link{text-decoration:none;font-size:11.5px;font-weight:600;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:3px 8px}
+.nav-dist-link span{color:var(--muted);font-weight:500}
+.nav-dist-link:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.nav-dist-link.hit{border-color:var(--gold);color:var(--gold);background:var(--gold-soft)}
 </style>
 <script>try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.dataset.tema=t}catch(e){}</script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
@@ -66,8 +106,8 @@ html:not([data-tema="light"]) #map .leaflet-tile-pane{filter:grayscale(85%) inve
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 </head><body><div class="kap">
-<div class="ust"><h1 style="margin:0">⛽ Yakıt &amp; Şarj Radarı</h1><button class="pill" id="temaBtn" aria-label="Açık temaya geç">☀️</button></div>
-<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><a class="pill" href="https://cisey.github.io/" style="text-decoration:none">← Ana sayfa</a><button class="pill on" id="kurBtn" style="display:none">📲 Ana ekrana ekle</button></div>
+<div class="ust"><div class="ust-sol"><button class="pill nav-menu-btn" id="openNavBtn" type="button" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="Menü ve İl/İlçe Sayfaları">☰</button><h1 style="margin:0">⛽ Yakıt &amp; Şarj Radarı</h1></div><button class="pill" id="temaBtn" aria-label="Açık temaya geç">☀️</button></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><a class="pill" href="https://cisey.github.io/" style="text-decoration:none">← Ana sayfa</a><a class="pill" href="./rehberler/" style="text-decoration:none">📚 İl / İlçe Sayfaları</a><button class="pill on" id="kurBtn" style="display:none">📲 Ana ekrana ekle</button></div>
 <div class="durum" id="durum">Konumun aranıyor…</div>
 
 <div class="kart" id="baslaKart">
@@ -117,7 +157,41 @@ html:not([data-tema="light"]) #map .leaflet-tile-pane{filter:grayscale(85%) inve
   <div id="liste"></div>
   <div id="harita"><div id="map"></div></div>
 </div>
-<p class="foot"><a href="hakkinda.html" style="color:var(--accent);font-weight:700;text-decoration:none">ℹ️ Hakkında</a> · <a href="https://github.com/cisey/akaryakit-istasyonlari" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;text-decoration:none">GitHub</a><br>Akaryakıt: Opet, PO, Shell, Total, Aytemiz, Alpet, Sunpet, M Oil, TPPD, Kadoil · Şarj: 170 ağ · Harita © OpenStreetMap</p>
+<p class="foot"><a href="./rehberler/" style="color:var(--accent);font-weight:700;text-decoration:none">📚 81 İl &amp; İlçe Sayfaları</a> · <a href="hakkinda.html" style="color:var(--accent);font-weight:700;text-decoration:none">ℹ️ Hakkında</a> · <a href="https://github.com/cisey/akaryakit-istasyonlari" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;text-decoration:none">GitHub</a><br>Akaryakıt: Opet, PO, Shell, Total, Aytemiz, Alpet, Sunpet, M Oil, TPPD, Kadoil · Şarj: 170 ağ · Harita © OpenStreetMap</p>
+</div>
+<div id="navDrawer" class="nav-drawer" aria-hidden="true">
+  <div class="nav-drawer-backdrop" data-close-nav="true"></div>
+  <nav class="nav-drawer-panel" aria-label="Site menüsü ve ilçe sayfaları">
+    <div class="nav-drawer-head">
+      <div class="nav-brand"><span aria-hidden="true">⛽</span><span>Yakıt &amp; Şarj Radarı</span></div>
+      <button id="closeNavBtn" type="button" class="nav-close" aria-label="Menüyü kapat">✕</button>
+    </div>
+    <div class="nav-drawer-body">
+      <a href="./rehberler/" class="nav-primary-link">
+        <span>📚 Tüm İl &amp; İlçe Sayfaları</span>
+        <small id="navTotalMeta">81 İl →</small>
+      </a>
+      <div id="navContextLink" class="nav-context-slot" style="display:none"></div>
+      <div class="nav-section-label">Modlar</div>
+      <div class="nav-quick-grid">
+        <button type="button" class="nav-quick-btn" data-nav-mod="yakin">📍 Yakın</button>
+        <button type="button" class="nav-quick-btn" data-nav-mod="once">🧭 Önümde</button>
+        <button type="button" class="nav-quick-btn" data-nav-mod="rota">🛣️ Güzergâh</button>
+        <button type="button" class="nav-quick-btn" data-nav-mod="kesfet">🔍 Keşfet</button>
+      </div>
+      <div class="nav-quick-grid" style="margin-top:-2px">
+        <a class="nav-quick-btn" href="./hakkinda.html" style="text-decoration:none">ℹ️ Hakkında</a>
+        <a class="nav-quick-btn" href="https://cisey.github.io/" style="text-decoration:none">← Tüm Projeler</a>
+      </div>
+      <div class="nav-section-label">İl &amp; İlçe Sayfaları</div>
+      <div class="nav-search-wrap">
+        <span class="nav-search-icon" aria-hidden="true">🔍</span>
+        <input id="navGuideSearch" type="search" placeholder="İl veya ilçe ara (ör. Çankaya)..." autocomplete="off">
+        <button id="navGuideSearchClear" type="button" class="nav-clear" style="display:none" aria-label="Aramayı temizle">✕</button>
+      </div>
+      <div id="navGuideList" class="nav-guide-list"><p class="bos" style="padding:14px 4px">Yükleniyor…</p></div>
+    </div>
+  </nav>
 </div>
 <script>
 const BR=[["Opet", "#2563eb"], ["Petrol Ofisi", "#dc2626"], ["Shell", "#eab308"], ["Total", "#f43f5e"], ["Aytemiz", "#16a34a"], ["Alpet", "#0891b2"], ["Sunpet", "#f97316"], ["M Oil", "#8b5cf6"], ["TPPD", "#64748b"], ["Kadoil", "#14b8a6"]];
@@ -517,6 +591,87 @@ function haritaCiz(l,pasGec){
   else if(S.konum)map.setView([S.konum.lat,S.konum.lon],12);
   else kadrajUygula(TR_SINIR,14);
 }
+// Sol açılır menü (81 il & 900 ilçe sayfaları)
+let dizinVerisi=null,dizinIstek=null,navSearchTimer=null;
+const navAcikIl=new Set();
+function dizinYukle(){
+  if(dizinVerisi)return Promise.resolve(dizinVerisi);
+  if(dizinIstek)return dizinIstek;
+  return dizinIstek=fetch('./rehberler/dizin.json').then(r=>{if(!r.ok)throw new Error();return r.json()}).then(raw=>{
+    const topIlce=raw.reduce((s,r)=>s+(r[4]?r[4].length:0),0);
+    $('navTotalMeta').textContent=`${raw.length} İl · ${topIlce} İlçe →`;
+    dizinVerisi=raw.map(r=>({
+      il:r[0],dosya:r[1],tot:(r[2]||0)+(r[3]||0),folded:fold(r[0]),
+      ilceler:(r[4]||[]).map(d=>({ad:d[0],dosya:d[1],tot:(d[2]||0)+(d[3]||0),folded:fold(d[0])}))
+    }));
+    return dizinVerisi;
+  }).catch(()=>{$('navGuideList').innerHTML='<p class="bos" style="padding:14px 4px">Liste yüklenemedi.</p>';dizinIstek=null;return null});
+}
+function renderNavContextLink(){
+  const slot=$('navContextLink');if(!slot)return;
+  const il=$('kIl')?$('kIl').value:'';
+  const ic=$('kIlce')?$('kIlce').value:'';
+  if(!il||!dizinVerisi){slot.style.display='none';slot.innerHTML='';return}
+  const ilObj=dizinVerisi.find(x=>x.il===il);
+  if(!ilObj){slot.style.display='none';slot.innerHTML='';return}
+  let href='./rehberler/'+ilObj.dosya,label=il+' Sayfasını Aç';
+  if(ic){
+    const dObj=ilObj.ilceler.find(d=>d.ad===ic);
+    if(dObj){href='./rehberler/'+dObj.dosya;label=ic+' ('+il+') Sayfasını Aç'}
+  }
+  slot.innerHTML=`<a class="nav-context-link" href="${esc(href)}"><span>📍 ${esc(label)}</span><span aria-hidden="true">→</span></a>`;
+  slot.style.display='flex';
+}
+function renderNavGuideList(rawQ){
+  if(!dizinVerisi)return;
+  const fq=fold(rawQ||'');
+  const secIl=$('kIl')?$('kIl').value:'';
+  if(!fq&&secIl)navAcikIl.add(secIl);
+  const ilHitN=fq?dizinVerisi.filter(x=>x.folded.includes(fq)).length:0;
+  const parts=[];
+  for(const item of dizinVerisi){
+    const ilHit=!fq||item.folded.includes(fq);
+    const distHits=fq?item.ilceler.filter(d=>d.folded.includes(fq)):[];
+    if(fq&&!ilHit&&!distHits.length)continue;
+    const isExp=fq?(distHits.length>0||(ilHit&&item.ilceler.length>0&&ilHitN<=3)):navAcikIl.has(item.il);
+    const shown=fq&&!ilHit?distHits:item.ilceler;
+    const tog=item.ilceler.length?`<button type="button" class="nav-prov-toggle" data-nav-prov="${esc(item.il)}" aria-expanded="${isExp?'true':'false'}">${item.ilceler.length} ${isExp?'▴':'▾'}</button>`:'';
+    const dHtml=isExp&&shown.length?`<div class="nav-dist-list">${shown.map(d=>`<a class="nav-dist-link${fq&&d.folded.includes(fq)?' hit':''}" href="./rehberler/${esc(d.dosya)}">${esc(d.ad)} <span>(${d.tot})</span></a>`).join('')}</div>`:'';
+    parts.push(`<div class="nav-prov-item"><div class="nav-prov-row"><a class="nav-prov-link" href="./rehberler/${esc(item.dosya)}"><span>${esc(item.il)}</span><span class="nav-cnt">${item.tot}</span></a>${tog}</div>${dHtml}</div>`);
+  }
+  $('navGuideList').innerHTML=parts.length?parts.join(''):'<p class="bos" style="padding:12px 4px">Eşleşen il veya ilçe bulunamadı.</p>';
+}
+function openNavDrawer(){
+  const d=$('navDrawer');if(!d)return;
+  d.classList.add('open');d.setAttribute('aria-hidden','false');$('openNavBtn').setAttribute('aria-expanded','true');
+  dizinYukle().then(v=>{if(v){renderNavContextLink();renderNavGuideList($('navGuideSearch').value)}});
+}
+function closeNavDrawer(){
+  const d=$('navDrawer');if(!d)return;
+  d.classList.remove('open');d.setAttribute('aria-hidden','true');$('openNavBtn').setAttribute('aria-expanded','false');
+}
+$('openNavBtn').onclick=openNavDrawer;
+$('closeNavBtn').onclick=closeNavDrawer;
+document.querySelectorAll('[data-close-nav]').forEach(el=>el.addEventListener('click',closeNavDrawer));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('navDrawer').classList.contains('open'))closeNavDrawer()});
+$('navGuideSearch').addEventListener('input',()=>{
+  const v=$('navGuideSearch').value;$('navGuideSearchClear').style.display=v?'':'none';
+  clearTimeout(navSearchTimer);navSearchTimer=setTimeout(()=>renderNavGuideList(v),120);
+});
+$('navGuideSearchClear').onclick=()=>{clearTimeout(navSearchTimer);$('navGuideSearch').value='';$('navGuideSearchClear').style.display='none';renderNavGuideList('')};
+$('navGuideList').onclick=e=>{
+  const btn=e.target.closest('.nav-prov-toggle');if(!btn)return;
+  const prov=btn.dataset.navProv;if(!prov)return;
+  if(navAcikIl.has(prov))navAcikIl.delete(prov);else navAcikIl.add(prov);
+  renderNavGuideList($('navGuideSearch').value);
+};
+document.querySelectorAll('[data-nav-mod]').forEach(btn=>btn.addEventListener('click',()=>{
+  const m=btn.dataset.navMod;closeNavDrawer();
+  $('baslaKart').style.display='none';$('sonuc').style.display='';S.mod=m;
+  document.querySelectorAll('#modSeg button').forEach(x=>x.classList.toggle('on',x.dataset.m===m));
+  S.adet=30;ciz();
+}));
+
 // PWA: kurulum düğmesi + çevrimdışı önbellek
 let kurOlay=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();kurOlay=e;$('kurBtn').style.display=''});
@@ -529,6 +684,13 @@ gerekliVeriYukle(S.tur).then(()=>{
   const turAd=S.tur==='yakit'?' akaryakıt istasyonu':S.tur==='sarj'?' şarj noktası':' istasyon';
   $('durum').textContent=D.length.toLocaleString('tr')+turAd+' hazır.';
   kesfetHazirla();
+  if(location.hash.startsWith('#kesfet=')){
+    const ilHedef=decodeURIComponent(location.hash.slice(8));
+    if([...$('kIl').options].some(o=>o.value===ilHedef)){
+      $('kIl').value=ilHedef;ilceDoldur();$('baslaKart').style.display='none';$('sonuc').style.display='';S.mod='kesfet';
+      document.querySelectorAll('#modSeg button').forEach(x=>x.classList.toggle('on',x.dataset.m==='kesfet'));ciz();
+    }
+  }
   if(new URLSearchParams(location.search).get('mod')==='konum')konumIste();
   if($('sonuc').style.display!=='none'||S.konum)ciz();
 }).catch(()=>{$('durum').textContent='İstasyon listesi yüklenemedi. İnternet yoksa önce bir kez bağlantıyla açman gerekir.'});

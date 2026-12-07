@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Hasankeyf (Batman) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Batman Hasankeyf&#x27;te 2 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Batman-Hasankeyf.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Hasankeyf (Batman) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Batman Hasankeyf&#x27;te 2 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Batman-Hasankeyf.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Hasankeyf (Batman) Akaryakıt ve Şarj İstasyonları", "description": "Batman Hasankeyf'te 2 akaryakıt istasyonu ve 2 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 4, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "GasStation", "name": "Hasankeyf", "url": "https://www.google.com/maps/dir/?api=1&destination=37.73689,41.40856&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "ElectricVehicleChargingStation", "name": "Hasankeyf Asmalı Konak", "url": "https://www.google.com/maps/dir/?api=1&destination=37.7337,41.36148&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "ElectricVehicleChargingStation", "name": "Hasbahçe Oteli", "url": "https://www.google.com/maps/dir/?api=1&destination=37.73147,41.42121&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Oguzlar Dinlenme Tesisleri Petrol İnsaat", "url": "https://www.google.com/maps/dir/?api=1&destination=37.67979,41.45213&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Batman.html">← Batman</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Hasankeyf · Batman</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">4</span> istasyon · ⛽ 2 akaryakıt · ⚡ 2 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Batman · Diğer İlçeler (6)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Batman-Besiri.html">Beşiri <span>(6)</span></a><a class="ilce-chip" href="./Batman-Gercus.html">Gercüş <span>(3)</span></a><a class="ilce-chip aktif" href="./Batman-Hasankeyf.html">Hasankeyf <span>(4)</span></a><a class="ilce-chip" href="./Batman-Kozluk.html">Kozluk <span>(8)</span></a><a class="ilce-chip" href="./Batman-Merkez.html">Merkez <span>(63)</span></a><a class="ilce-chip" href="./Batman-Sason.html">Sason <span>(1)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.73689,41.40856&travelmode=driving">Hasankeyf</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.7337,41.36148&travelmode=driving">Hasankeyf Asmalı Konak</a> (Turuncu Mühendislik)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.73147,41.42121&travelmode=driving">Hasbahçe Oteli</a> (CheckPoint)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=37.67979,41.45213&travelmode=driving">Oguzlar Dinlenme Tesisleri Petrol İnsaat</a> (Kadoil)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Batman","ilce":"Hasankeyf","ilDosya":"Batman.html","U":["https://turuncusarj.com/","https://checkpointsarj.com.tr/"],"I":[{"t":0,"m":"KA","n":"Oguzlar Dinlenme Tesisleri Petrol İnsaat","f":0,"la":37.67979,"lo":41.45213},{"t":0,"m":"PO","n":"Hasankeyf","f":0,"la":37.73689,"lo":41.40856},{"t":1,"m":"Turuncu Mühendislik","n":"Hasankeyf Asmalı Konak","f":2,"la":37.7337,"lo":41.36148,"u":0},{"t":1,"m":"CheckPoint","n":"Hasbahçe Oteli","f":18,"la":37.73147,"lo":41.42121,"kw":120,"u":1}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>

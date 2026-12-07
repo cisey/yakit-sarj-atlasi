@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Merkez (Ordu) Akaryakıt ve Şarj İstasyonları</title>
+<meta name="description" content="Ordu Merkez&#x27;de 7 akaryakıt istasyonu ve 4 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<link rel="canonical" href="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Ordu-Merkez.html">
+<link rel="icon" href="../icon-192.png">
+<meta property="og:title" content="Merkez (Ordu) Akaryakıt ve Şarj İstasyonları">
+<meta property="og:description" content="Ordu Merkez&#x27;de 7 akaryakıt istasyonu ve 4 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cisey.github.io/akaryakit-istasyonlari/rehberler/Ordu-Merkez.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Merkez (Ordu) Akaryakıt ve Şarj İstasyonları", "description": "Ordu Merkez'de 7 akaryakıt istasyonu ve 4 elektrikli şarj noktası; haritada gör, filtrele ve yol tarifi al.", "numberOfItems": 11, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "ElectricVehicleChargingStation", "name": "Altaş Ford", "url": "https://www.google.com/maps/dir/?api=1&destination=40.98617,37.87972&travelmode=driving"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "ElectricVehicleChargingStation", "name": "Kalafatlar Orsan", "url": "https://www.google.com/maps/dir/?api=1&destination=40.95983,37.89738&travelmode=driving"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "GasStation", "name": "Kanioğlu İnşaat Gıda Nakliye", "url": "https://www.google.com/maps/dir/?api=1&destination=40.95711,37.89746&travelmode=driving"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "GasStation", "name": "Lotus Orman Ürü. Nak. Tic. San Ve Paz. Ano", "url": "https://www.google.com/maps/dir/?api=1&destination=40.9779,37.9452&travelmode=driving"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "GasStation", "name": "Ordu", "url": "https://www.google.com/maps/dir/?api=1&destination=40.96881,37.89714&travelmode=driving"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "ElectricVehicleChargingStation", "name": "Ordu 3M Migros", "url": "https://www.google.com/maps/dir/?api=1&destination=40.98617,37.87972&travelmode=driving"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "ElectricVehicleChargingStation", "name": "Orpin Petrol", "url": "https://www.google.com/maps/dir/?api=1&destination=40.96854,37.92318&travelmode=driving"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "GasStation", "name": "Özler Dizel Servis Hizm.Oto Nakliya Gıda İnş", "url": "https://www.google.com/maps/dir/?api=1&destination=40.97592,37.98847&travelmode=driving"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "GasStation", "name": "Poyraz Petrol Turizm Gıda İnş.Taah. Nak", "url": "https://www.google.com/maps/dir/?api=1&destination=40.9319,37.8642&travelmode=driving"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "GasStation", "name": "Yaramanoğulları Akaryakıt İnş. Nak.Gıd", "url": "https://www.google.com/maps/dir/?api=1&destination=41.01915,37.83323&travelmode=driving"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "GasStation", "name": "Yüceler Ünye", "url": "https://www.google.com/maps/dir/?api=1&destination=41.10588,37.38173&travelmode=driving"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="./rehber.css">
+<script>try{var _t=localStorage.getItem('tema');document.documentElement.dataset.tema=(_t==='light')?'light':'dark';}catch(e){document.documentElement.dataset.tema='dark';}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top-nav" aria-label="Gezinti">
+    <div class="nav-links">
+      <button id="openNavBtn" type="button" class="nav-menu-btn" aria-label="İl ve ilçe menüsü" aria-controls="navDrawer" aria-expanded="false" title="İl ve ilçe sayfaları">☰</button>
+      <a class="back" href="./Ordu.html">← Ordu</a>
+      <a class="back" href="../">⛽ Ana Uygulama</a>
+    </div>
+    <button type="button" id="temaBtn" class="tema-btn">☀️ Açık</button>
+  </nav>
+
+  <header class="head">
+    <h1>⛽ Merkez · Ordu</h1>
+    <div class="sub-meta">Veri tarihi: 07.12.2026 · <span id="istSayisi">11</span> istasyon · ⛽ 7 akaryakıt · ⚡ 4 şarj</div>
+  </header>
+
+  <details class="ilce-kutusu"><summary><span>📍 Ordu · Diğer İlçeler (16)</span><span>▾</span></summary><div class="ilce-strip"><a class="ilce-chip" href="./Ordu-Akkus.html">Akkuş <span>(2)</span></a><a class="ilce-chip" href="./Ordu-Altinordu.html">Altınordu <span>(36)</span></a><a class="ilce-chip" href="./Ordu-Aybasti.html">Aybastı <span>(2)</span></a><a class="ilce-chip" href="./Ordu-Catalpinar.html">Çatalpınar <span>(1)</span></a><a class="ilce-chip" href="./Ordu-Fatsa.html">Fatsa <span>(28)</span></a><a class="ilce-chip" href="./Ordu-Golkoy.html">Gölköy <span>(2)</span></a><a class="ilce-chip" href="./Ordu-Gulyali.html">Gülyalı <span>(8)</span></a><a class="ilce-chip" href="./Ordu-Gurgentepe.html">Gürgentepe <span>(3)</span></a><a class="ilce-chip" href="./Ordu-Kabaduz.html">Kabadüz <span>(1)</span></a><a class="ilce-chip" href="./Ordu-Korgan.html">Korgan <span>(2)</span></a><a class="ilce-chip" href="./Ordu-Kumru.html">Kumru <span>(7)</span></a><a class="ilce-chip aktif" href="./Ordu-Merkez.html">Merkez <span>(11)</span></a><a class="ilce-chip" href="./Ordu-Mesudiye.html">Mesudiye <span>(1)</span></a><a class="ilce-chip" href="./Ordu-Persembe.html">Perşembe <span>(4)</span></a><a class="ilce-chip" href="./Ordu-Ulubey.html">Ulubey <span>(2)</span></a><a class="ilce-chip" href="./Ordu-Unye.html">Ünye <span>(28)</span></a></div></details>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="🔍 İstasyon adı, marka veya ilçe ara...">
+    <details class="fdr" id="fdr">
+      <summary>⚙️ Sırala · Filtrele · Seç</summary>
+      <div class="fdr-icerik">
+        <div class="frow">
+          <select id="ic" aria-label="İlçe" style="display:none"></select>
+          <select id="marka" aria-label="Marka veya şarj ağı"></select>
+          <select id="sirala" aria-label="Sıralama">
+            <option value="az">🔤 Alfabetik (A–Z)</option>
+            <option value="yakin">📍 Bana Yakın</option>
+            <option value="kw">⚡ En Yüksek Güç (kW)</option>
+          </select>
+        </div>
+        <div class="check-row" id="ozChecks">
+          <label class="chk"><input type="checkbox" data-o="1"> LPG</label>
+          <label class="chk"><input type="checkbox" data-o="2"> ⚡ Şarj</label>
+          <label class="chk"><input type="checkbox" data-o="4"> 🛒 Market</label>
+          <label class="chk"><input type="checkbox" data-o="8"> 🚿 Yıkama</label>
+          <label class="chk"><input type="checkbox" data-o="16"> DC hızlı</label>
+          <label class="chk"><input type="checkbox" data-o="32"> AC</label>
+        </div>
+        <div class="act-row">
+          <button type="button" id="btnYakin" class="reset">📍 Bana Yakın</button>
+          <button type="button" id="btnPaylas" class="reset">🔗 Paylaş</button>
+          <button type="button" id="btnWa" class="reset">💬 WhatsApp</button>
+          <button type="button" id="btnSifirla" class="reset">↺ Sıfırla</button>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div id="sarjNot" class="sarj-not hidden">ℹ️ AC/DC ve kW bilgileri operatör ve konum eşleştirmesiyle derlenmiştir, tahmini olabilir. Yola çıkmadan operatörün uygulamasından teyit et.</div>
+  <div id="map"></div>
+  <main id="list"></main>
+  <noscript><ul><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.98617,37.87972&travelmode=driving">Altaş Ford</a> (WAT)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.95983,37.89738&travelmode=driving">Kalafatlar Orsan</a> (WAT)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.95711,37.89746&travelmode=driving">Kanioğlu İnşaat Gıda Nakliye</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.9779,37.9452&travelmode=driving">Lotus Orman Ürü. Nak. Tic. San Ve Paz. Ano</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.96881,37.89714&travelmode=driving">Ordu</a> (Petrol Ofisi)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.98617,37.87972&travelmode=driving">Ordu 3M Migros</a> (Trugo)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.96854,37.92318&travelmode=driving">Orpin Petrol</a> (SHARZ.NET)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.97592,37.98847&travelmode=driving">Özler Dizel Servis Hizm.Oto Nakliya Gıda İnş</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=40.9319,37.8642&travelmode=driving">Poyraz Petrol Turizm Gıda İnş.Taah. Nak</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.01915,37.83323&travelmode=driving">Yaramanoğulları Akaryakıt İnş. Nak.Gıd</a> (Aytemiz)</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=41.10588,37.38173&travelmode=driving">Yüceler Ünye</a> (Shell)</li></ul></noscript>
+
+  <footer class="foot">
+    ⛽ Yakıt &amp; Şarj Radarı · Harita: © OpenStreetMap<br>
+    <a href="./index.html">Tüm 81 İl ve İlçe Sayfaları</a> · <a href="../">Etkileşimli Ana Uygulama</a> · <a href="../hakkinda.html">Hakkında</a>
+  </footer>
+</div>
+
+<script id="veri" type="application/json">{"isIl":false,"il":"Ordu","ilce":"Merkez","ilDosya":"Ordu.html","U":["https://www.watmobilite.com/cozumler/kamusal-alanlar#guncel-fiyat-ve-tarifeler","https://sharz.net/tr","https://www.trugo.com.tr/price"],"I":[{"t":0,"m":"AY","n":"Özler Dizel Servis Hizm.Oto Nakliya Gıda İnş","f":13,"la":40.97592,"lo":37.98847},{"t":0,"m":"AY","n":"Poyraz Petrol Turizm Gıda İnş.Taah. Nak","f":13,"la":40.9319,"lo":37.8642},{"t":0,"m":"AY","n":"Kanioğlu İnşaat Gıda Nakliye","f":13,"la":40.95711,"lo":37.89746},{"t":0,"m":"AY","n":"Lotus Orman Ürü. Nak. Tic. San Ve Paz. Ano","f":13,"la":40.9779,"lo":37.9452},{"t":0,"m":"AY","n":"Yaramanoğulları Akaryakıt İnş. Nak.Gıd","f":13,"la":41.01915,"lo":37.83323},{"t":0,"m":"PO","n":"Ordu","f":0,"la":40.96881,"lo":37.89714},{"t":0,"m":"SH","n":"Yüceler Ünye","f":6,"la":41.10588,"lo":37.38173},{"t":1,"m":"WAT","n":"Altaş Ford","f":18,"la":40.98617,"lo":37.87972,"u":0},{"t":1,"m":"WAT","n":"Kalafatlar Orsan","f":18,"la":40.95983,"lo":37.89738,"kw":120,"u":0},{"t":1,"m":"SHARZ.NET","n":"Orpin Petrol","f":34,"la":40.96854,"lo":37.92318,"kw":22,"u":1},{"t":1,"m":"Trugo","n":"Ordu 3M Migros","f":18,"la":40.98617,"lo":37.87972,"u":2}]}</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="./rehber.js"></script>
+</body>
+</html>
