@@ -242,12 +242,13 @@ const fark=(a,b)=>{let d=((a-b+540)%360)-180;return d};
 const mesafe=d=>d<1?Math.round(d*1000)+' m':d.toFixed(1).replace('.',',')+' km';
 const S={konum:null,yon:null,hiz:null,mod:'yakin',cap:15,markalar:new Set(),oz:0,tur:'yakit',ag:-1,adet:30,gorunum:'liste',izle:null,secimModu:false,onceki:null,son:0};
 try{const k=JSON.parse(localStorage.getItem('akaryakit')||'{}');if(k.markalar)S.markalar=new Set(k.markalar);if(k.cap)S.cap=k.cap;if(k.oz)S.oz=k.oz;if(k.tur)S.tur=k.tur;if(k.agAd)S.agAd=k.agAd}catch(e){}
+const akaryakitMarkasiAktif=()=>S.tur!=='sarj'&&S.markalar.size>0;
 function suz(x){
   const ev=x[8]===1;
   if(S.tur==='yakit'&&ev)return false;
   if(S.tur==='sarj'&&!ev)return false;
   if(S.ag>=0){if(x[0]!==S.ag)return false}
-  else if(S.markalar.size&&(ev||!S.markalar.has(x[0])))return false;
+  else if(akaryakitMarkasiAktif()&&(ev||!S.markalar.has(x[0])))return false;
   return !S.oz||(x[4]&S.oz)===S.oz;
 }
 function ozEt(x){return [x[4]&1?'LPG':'',x[4]&2?'⚡':'',x[10]?x[10]+' kW':'',x[4]&16?'DC':'',x[4]&32?'AC':'',x[4]&4?'🛒':'',x[4]&8?'🚿':''].filter(Boolean).join(' ')}
@@ -280,7 +281,7 @@ $('temizleBtn').onclick=temizle;
 $('filtreBtn').onclick=()=>{const k=$('filtreKutu');k.style.display=k.style.display==='none'?'':'none'};
 function chipYaz(){
   $('sarjNot').style.display=S.tur==='yakit'?'none':'';
-  const n=S.markalar.size+[1,2,4,8,16,32].filter(b=>S.oz&b).length+(S.cap!==15?1:0)+(S.tur!=='yakit'?1:0)+(S.ag>=0?1:0);
+  const n=(akaryakitMarkasiAktif()?S.markalar.size:0)+[1,2,4,8,16,32].filter(b=>S.oz&b).length+(S.cap!==15?1:0)+(S.tur!=='yakit'?1:0)+(S.ag>=0?1:0);
   $('filtreBtn').textContent='⚙️ Filtreler'+(n?' ('+n+' aktif)':'')+' · '+(S.cap>=9999?'Tümü':S.cap+' km');
   $('markaChips').innerHTML='<button data-b="-1" class="'+(S.markalar.size?'':'on')+'">Hepsi</button>'+BR.slice(0,FN).map((b,i)=>`<button data-b="${i}" class="${S.markalar.has(i)?'on':''}"><span class="dot" style="background:${b[1]}"></span>${b[0]}</button>`).join('');
   document.querySelectorAll('#turChips button').forEach(b=>b.classList.toggle('on',b.dataset.t===S.tur));
@@ -469,7 +470,7 @@ function rotaCiz(){
   $('durum').textContent=`🛣️ ${R.ad} · ${Math.round(R.toplam)} km · ${sureYaz(R.sure)}${ek!=null?` · kalan ${Math.round(kal)} km`:''}`;
   $('rotaBilgi').textContent=`Yolun ±${R.koridor} km'sinde ${ileri.length} istasyon${ek!=null?' (önünde)':''}.`;
   if(S.gorunum==='harita'){$('liste').style.display='none';$('harita').style.display='block';haritaCiz(ileri.slice(0,300));return}
-  const fAd=(S.ag>=0?BR[S.ag][0]:[...S.markalar].map(i=>BR[i][0]).join('/'))+(S.oz&16?' DC hızlı':'')+(S.oz&32?' AC':'')+(S.tur==='sarj'?' şarj noktası':'')+(S.oz&1?' LPG':'')+(S.oz&2?' şarj':'')+(S.oz&4?' market':'')+(S.oz&8?' yıkama':'');
+  const fAd=(S.ag>=0?BR[S.ag][0]:akaryakitMarkasiAktif()?[...S.markalar].map(i=>BR[i][0]).join('/'):'')+(S.oz&16?' DC hızlı':'')+(S.oz&32?' AC':'')+(S.tur==='sarj'?' şarj noktası':'')+(S.oz&1?' LPG':'')+(S.oz&2?' şarj':'')+(S.oz&4?' market':'')+(S.oz&8?' yıkama':'');
   const uyar=(a,b)=>b-a>=GAP?`<div class="row uyr"><div class="ok" style="font-size:24px">⚠️</div><div class="body"><div class="nm">${Math.round(b-a)} km boyunca ${esc((fAd.trim()||'istasyon'))} yok</div><div class="meta">${mesafe(a)} → ${mesafe(Math.min(b,kal))} ileride</div></div></div>`:'';
   let h='<div class="liste">',onceki=0,say=0;
   for(const o of ileri){
