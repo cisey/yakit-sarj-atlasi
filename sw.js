@@ -8,7 +8,7 @@ self.addEventListener('install',e=>{
 self.addEventListener('activate',e=>{
   e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));
 });
-// Önce önbellekten hızlıca ver, arkadan güncelle (istasyonlar_sarj.json ilk seçildiğinde otomatik önbelleğe alınır)
+// Çevrimiçi gezinmede güncel sayfayı kullan. İstasyon verisi önbellekten hızlıca açılır.
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
   const u=new URL(r.url);
@@ -16,7 +16,13 @@ self.addEventListener('fetch',e=>{
   if(!bizim&&!leaflet)return;   // harita karoları, yazı tipi, analitik: önbelleğe alma
   e.respondWith(caches.open(V).then(async c=>{
     const eski=await c.match(r,{ignoreSearch:true});
-    const ag=fetch(r).then(y=>{if(y&&y.ok)c.put(r,y.clone());return y}).catch(()=>null);
+    const guncel= bizim && (r.mode==='navigate'||u.pathname.endsWith('/istasyon-google.js')||u.pathname.endsWith('/rehberler/rehber.js'));
+    const istek=guncel?fetch(r,{cache:'no-cache'}):fetch(r);
+    const ag=istek.then(async y=>{
+      if(y.ok)await c.put(r,y.clone()).catch(()=>{});
+      return y;
+    }).catch(()=>null);
+    if(guncel)return (await ag)||eski||new Response('Çevrimdışı',{status:503});
     return eski||(await ag)||new Response('Çevrimdışı',{status:503});
   }));
 });
