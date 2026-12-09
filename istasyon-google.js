@@ -13,6 +13,6 @@
 
     const konum = encodeURIComponent(`${enlem},${boylam}`);
     const url = `https://www.google.com/maps/search/?api=1&amp;query=${konum}&amp;query_place_id=${encodeURIComponent(kimlik)}`;
-    return `<a class="google-profil" href="${url}" target="_blank" rel="noopener noreferrer">Google puan ve yorumları ↗</a>`;
+    return `<a class="google-profil" href="${url}" target="_blank" rel="noopener noreferrer">Google Haritalar’da aç ↗</a>`;
   };
 })();
