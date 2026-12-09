@@ -418,6 +418,7 @@
     ].filter(Boolean).join(" ");
   }
 
+  const googleProfil = (x) => globalThis.istasyonGoogleProfili?.(x._mAd, x.la, x.lo) || "";
   const gitLink = (x) => `https://www.google.com/maps/dir/?api=1&destination=${x.la},${x.lo}&travelmode=driving`;
 
   function ok(x, ignoreTab) {
@@ -471,6 +472,7 @@
           <span>${esc(konumMeta)}</span>
           ${ozl ? `<span class="tag">${esc(ozl)}</span>` : ""}
           ${ucretHtml}
+          ${googleProfil(x)}
         </div>
       </div>
       <a class="git" href="${gitLink(x)}" target="_blank" rel="noopener noreferrer">Yol tarifi</a>
@@ -518,7 +520,7 @@
         fillColor: renk,
         fillOpacity: 0.94,
       }).bindPopup(
-        `<b>${esc(x.n)}</b><br>${esc(mAd)}${x.d ? " · " + esc(x.d) : ""}${distStr}${ozl ? "<br>" + esc(ozl) : ""}${ucretStr}<br><a href="${gitLink(x)}" target="_blank" rel="noopener noreferrer">Yol tarifi →</a>`
+        `<b>${esc(x.n)}</b><br>${esc(mAd)}${x.d ? " · " + esc(x.d) : ""}${distStr}${ozl ? "<br>" + esc(ozl) : ""}${ucretStr}<br><a href="${gitLink(x)}" target="_blank" rel="noopener noreferrer">Yol tarifi →</a>${googleProfil(x) ? `<br>${googleProfil(x)}` : ""}`
       );
     });
 

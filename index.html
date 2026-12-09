@@ -48,6 +48,7 @@ button,select{font:inherit;color:var(--text)}
 .meta{font-size:12.5px;color:var(--muted);margin-top:3px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .br{font-weight:800;padding:1px 8px;border-radius:999px;color:#fff;font-size:11.5px}
 .tag{font-weight:700;color:var(--accent)}
+.google-profil{color:var(--accent);font-weight:700}
 .git{padding:9px 12px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;text-decoration:none;white-space:nowrap}
 .daha{width:100%;margin-top:10px;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700;cursor:pointer}
 .bos{text-align:center;color:var(--muted);padding:32px 16px;font-size:14px}
@@ -193,6 +194,7 @@ html:not([data-tema="light"]) #map .leaflet-tile-pane{filter:grayscale(85%) inve
     </div>
   </nav>
 </div>
+<script src="./istasyon-google.js"></script>
 <script>
 const BR=[["Opet", "#2563eb"], ["Petrol Ofisi", "#dc2626"], ["Shell", "#eab308"], ["Total", "#f43f5e"], ["Aytemiz", "#16a34a"], ["Alpet", "#0891b2"], ["Sunpet", "#f97316"], ["M Oil", "#8b5cf6"], ["TPPD", "#64748b"], ["Kadoil", "#14b8a6"]];
 let D=[];
@@ -346,6 +348,7 @@ function hesapla(){
 }
 function yonYazi(r){if(r==null)return'';const a=Math.abs(r);return a<=50?'önünde':a>=130?'arkanda':(r>0?'sağında':'solunda')}
 function ok(r){return`<svg viewBox="0 0 24 24" style="transform:rotate(${r}deg)"><path d="M12 2 L19 21 L12 17 L5 21 Z" fill="var(--accent)"/></svg>`}
+const googleProfil=x=>globalThis.istasyonGoogleProfili?.(BR[x[0]][0],x[2],x[3])||"";
 const gitLink=x=>`https://www.google.com/maps/dir/?api=1&destination=${x[2]},${x[3]}&travelmode=driving`;
 
 function ciz(gps){
@@ -384,7 +387,7 @@ function ciz(gps){
     const x=o.x,b=BR[x[0]],r=o.rel!=null?o.rel:o.br,ozl=ozEt(x);
     const dk=hiz?` · ~${Math.max(1,Math.round(o.d/hiz*60))} dk`:'';
     return`<div class="row"><div class="ok">${ok(r)}<b>${mesafe(o.d)}</b><small>${o.rel!=null?yonYazi(o.rel):''}${dk}</small></div>
-    <div class="body"><div class="nm">${esc(x[1])}</div><div class="meta"><span class="br" style="background:${b[1]}">${b[0]}</span><span>${esc([x[5],x[6]].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(', '))}</span>${ozl?`<span class="tag">${ozl}</span>`:''}${ucret(x)}</div></div>
+    <div class="body"><div class="nm">${esc(x[1])}</div><div class="meta"><span class="br" style="background:${b[1]}">${b[0]}</span><span>${esc([x[5],x[6]].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(', '))}</span>${ozl?`<span class="tag">${ozl}</span>`:''}${ucret(x)}${googleProfil(x)}</div></div>
     <a class="git" href="${gitLink(x)}" target="_blank" rel="noopener">Yol tarifi</a></div>`}).join('')+'</div>';
   if(l.length>S.adet)h+=`<button class="daha" id="dahaBtn">Daha fazla göster (${l.length-S.adet})</button>`;
   $('liste').innerHTML=h;const db=$('dahaBtn');if(db)db.onclick=()=>{S.adet+=40;ciz()};
@@ -478,7 +481,7 @@ function rotaCiz(){
     h+=uyar(onceki,o.d);onceki=o.d;
     const x=o.x,b=BR[x[0]],ozl=ozEt(x);
     h+=`<div class="row"><div class="ok"><b>${mesafe(o.d)}</b><small>~${sureYaz(o.d/hiz*60)}</small></div>
-    <div class="body"><div class="nm">${esc(x[1])}</div><div class="meta"><span class="br" style="background:${b[1]}">${b[0]}</span><span>yolun ${o.side}, ${mesafe(o.off)}</span>${ozl?`<span class="tag">${ozl}</span>`:''}${ucret(x)}</div></div>
+    <div class="body"><div class="nm">${esc(x[1])}</div><div class="meta"><span class="br" style="background:${b[1]}">${b[0]}</span><span>yolun ${o.side}, ${mesafe(o.off)}</span>${ozl?`<span class="tag">${ozl}</span>`:''}${ucret(x)}${googleProfil(x)}</div></div>
     <a class="git" href="${gitLink(x)}" target="_blank" rel="noopener">Yol tarifi</a></div>`;
   }
   if(say>=ileri.length)h+=uyar(onceki,kal);
@@ -542,7 +545,7 @@ function kesfetCiz(gps){
   let h='<div class="liste">'+l.slice(0,S.adet).map(o=>{
     const x=o.x,b=BR[x[0]],ozl=ozEt(x);
     return`<div class="row">${o.d!=null?`<div class="ok"><b>${mesafe(o.d)}</b></div>`:''}
-    <div class="body"><div class="nm">${esc(x[1])}</div><div class="meta"><span class="br" style="background:${b[1]}">${b[0]}</span><span>${esc([x[5],x[6]].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(', '))}</span>${ozl?`<span class="tag">${ozl}</span>`:''}${ucret(x)}</div></div>
+    <div class="body"><div class="nm">${esc(x[1])}</div><div class="meta"><span class="br" style="background:${b[1]}">${b[0]}</span><span>${esc([x[5],x[6]].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(', '))}</span>${ozl?`<span class="tag">${ozl}</span>`:''}${ucret(x)}${googleProfil(x)}</div></div>
     <a class="git" href="${gitLink(x)}" target="_blank" rel="noopener">Yol tarifi</a></div>`}).join('')+'</div>';
   if(l.length>S.adet)h+=`<button class="daha" id="dahaBtn">Daha fazla göster (${(l.length-S.adet).toLocaleString('tr')})</button>`;
   $('liste').innerHTML=h;const db=$('dahaBtn');if(db)db.onclick=()=>{S.adet+=60;ciz()};
@@ -553,7 +556,7 @@ function kesfetHaritaCiz(l){
   if(kume)map.removeLayer(kume);
   const kumeli=typeof L.markerClusterGroup==='function',liste=kumeli?l:l.slice(0,400);
   kume=kumeli?L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:50}):L.layerGroup();
-  const ms=liste.map(o=>L.circleMarker([o.x[2],o.x[3]],{radius:7,weight:2,color:'#fff',fillColor:BR[o.x[0]][1],fillOpacity:.95,bubblingMouseEvents:false}).bindPopup(`<b>${esc(o.x[1])}</b><br>${BR[o.x[0]][0]} · ${esc([o.x[5],o.x[6]].filter(Boolean).join(', '))}${o.d!=null?' · <b>'+mesafe(o.d)+'</b>':''}${ozEt(o.x)?'<br>'+ozEt(o.x):''}${ucret(o.x)}<br><a href="${gitLink(o.x)}" target="_blank" rel="noopener">Yol tarifi →</a>`));
+  const ms=liste.map(o=>L.circleMarker([o.x[2],o.x[3]],{radius:7,weight:2,color:'#fff',fillColor:BR[o.x[0]][1],fillOpacity:.95,bubblingMouseEvents:false}).bindPopup(`<b>${esc(o.x[1])}</b><br>${BR[o.x[0]][0]} · ${esc([o.x[5],o.x[6]].filter(Boolean).join(', '))}${o.d!=null?' · <b>'+mesafe(o.d)+'</b>':''}${ozEt(o.x)?'<br>'+ozEt(o.x):''}${ucret(o.x)}<br><a href="${gitLink(o.x)}" target="_blank" rel="noopener">Yol tarifi →</a>${googleProfil(o.x)?`<br>${googleProfil(o.x)}`:""}`));
   if(kumeli)kume.addLayers(ms);else ms.forEach(m=>kume.addLayer(m));
   map.addLayer(kume);
   kadrajUygula(liste.length?L.latLngBounds(liste.map(o=>[o.x[2],o.x[3]])):TR_SINIR,14);
@@ -584,7 +587,7 @@ function haritaCiz(l,pasGec){
   if(kume&&S.mod!=='kesfet'){map.removeLayer(kume);kume=null}
   if(kat)map.removeLayer(kat);if(pin)map.removeLayer(pin);
   if(S.konum)pin=L.circleMarker([S.konum.lat,S.konum.lon],{radius:9,weight:3,color:'#fff',fillColor:'#f43f5e',fillOpacity:1}).addTo(map);
-  const ogeler=l.map(o=>L.circleMarker([o.x[2],o.x[3]],{radius:7,weight:2,color:'#fff',fillColor:BR[o.x[0]][1],fillOpacity:.95,bubblingMouseEvents:false}).bindPopup(`<b>${esc(o.x[1])}</b><br>${BR[o.x[0]][0]} · <b>${mesafe(o.d)}</b>${ozEt(o.x)?'<br>'+ozEt(o.x):''}${ucret(o.x)}<br><a href="${gitLink(o.x)}" target="_blank" rel="noopener">Yol tarifi →</a>`));
+  const ogeler=l.map(o=>L.circleMarker([o.x[2],o.x[3]],{radius:7,weight:2,color:'#fff',fillColor:BR[o.x[0]][1],fillOpacity:.95,bubblingMouseEvents:false}).bindPopup(`<b>${esc(o.x[1])}</b><br>${BR[o.x[0]][0]} · <b>${mesafe(o.d)}</b>${ozEt(o.x)?'<br>'+ozEt(o.x):''}${ucret(o.x)}<br><a href="${gitLink(o.x)}" target="_blank" rel="noopener">Yol tarifi →</a>${googleProfil(o.x)?`<br>${googleProfil(o.x)}`:""}`));
   if(S.mod==='rota'&&R.pts)ogeler.push(L.polyline(R.pts,{color:'#38bdf8',weight:4,opacity:.85}));
   kat=L.featureGroup(ogeler).addTo(map);
   if(pasGec)return;
