@@ -2,7 +2,7 @@
 
 Türkiye'deki **16.997 akaryakıt ve elektrikli araç şarj istasyonunu** (**8.461 akaryakıt**, **8.536 şarj noktası**) canlı konumuna, gidiş yönüne ve güzergâhına göre listeleyen tek sayfalık web uygulaması. Yolda giderken "bana en yakın istasyon hangisi, hangisi önümde, yolumda hızlı şarj veya LPG var mı?" sorularının cevabını verir.
 
-**Canlı site:** https://cisey.github.io/akaryakit-istasyonlari/
+**Canlı site:** https://cisey.github.io/yakit-sarj-atlasi/
 
 ## Ne yapar?
 
