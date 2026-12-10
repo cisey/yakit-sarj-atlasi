@@ -681,7 +681,7 @@ let kurOlay=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();kurOlay=e;$('kurBtn').style.display=''});
 $('kurBtn').onclick=()=>{if(!kurOlay)return;kurOlay.prompt();kurOlay.userChoice.finally(()=>{kurOlay=null;$('kurBtn').style.display='none'})};
 window.addEventListener('appinstalled',()=>{$('kurBtn').style.display='none';parcaYukle('yakit').catch(()=>{});parcaYukle('sarj').catch(()=>{})});
-if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(err=>console.warn('Service Worker kaydı başarısız:',err));
 chipYaz();
 $('durum').textContent='İstasyon listesi yükleniyor…';
 gerekliVeriYukle(S.tur).then(()=>{
