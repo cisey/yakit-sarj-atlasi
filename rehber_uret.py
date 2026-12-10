@@ -24,7 +24,7 @@ CIKTI_KLASOR = os.path.join(KOK, "rehberler")
 DIZIN_JSON_YOL = os.path.join(CIKTI_KLASOR, "dizin.json")
 SITEMAP_YOL = os.path.join(KOK, "sitemap.xml")
 ROBOTS_YOL = os.path.join(KOK, "robots.txt")
-CANLI_KOK = "https://cisey.github.io/akaryakit-istasyonlari"
+CANLI_KOK = "https://cisey.github.io/yakit-sarj-atlasi"
 
 TR_ASCII = str.maketrans("çğıöşüÇĞİÖŞÜâîûÂÎÛ", "cgiosuCGIOSUaiuAIU")
 TR_LOWER_MAP = {"İ": "i", "I": "ı"}
