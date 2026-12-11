@@ -23,6 +23,11 @@ else $('sort').value='reviews';
 async function json(url){const response=await fetch(url);if(!response.ok)throw Error('Veri yüklenemedi');return response.json();}
 function options(id,values,placeholder){const select=$(id);select.replaceChildren(new Option(placeholder,''));[...new Set(values)].filter(Boolean).sort(order.compare).forEach(v=>select.add(new Option(v,v)));}
 function districts(){options('district',rows.filter(r=>r.city===$('city').value).map(r=>r.district),$('city').value?'Tüm ilçeler':'Önce il seç');$('district').disabled=!$('city').value;}
+function brands(){
+ const selected=$('brand').value,type=$('type').value;
+ options('brand',rows.filter(r=>!type||r.type===type).map(r=>r.brand),'Tüm markalar');
+ if([...$('brand').options].some(o=>o.value===selected))$('brand').value=selected;
+}
 function render(){
  const terms=fold($('q').value).trim().split(/\s+/).filter(Boolean);
  const list=rows.filter(r=>(!$('city').value||r.city===$('city').value)&&(!$('district').value||r.district===$('district').value)&&(!$('type').value||r.type===$('type').value)&&(!$('brand').value||r.brand===$('brand').value)&&r.rating>=Number($('rating').value)&&terms.every(t=>r.search.includes(t)));
@@ -45,12 +50,12 @@ async function load(){
   rows.forEach(r=>r.search=fold([r.name,r.city,r.district,r.type,r.brand].join(' ')));
   options('city',rows.map(r=>r.city),'Tüm iller');options('type',rows.map(r=>r.type),'Tümü');options('brand',rows.map(r=>r.brand),'Tüm markalar');
   const params=new URLSearchParams(location.search);for(const id of ['q','city','type','rating','brand','sort']){const value=params.get(id);if(value!==null&&(id==='q'||[...$(id).options].some(o=>o.value===value)))$(id).value=value;}
-  districts();const district=params.get('district');if([...$('district').options].some(o=>o.value===district))$('district').value=district;page=Math.max(1,parseInt(params.get('page'),10)||1);render();
+  brands();districts();const district=params.get('district');if([...$('district').options].some(o=>o.value===district))$('district').value=district;page=Math.max(1,parseInt(params.get('page'),10)||1);render();
  }catch(e){$('count').textContent='Veriler yüklenemedi. Bağlantını kontrol edip yeniden deneyebilirsin.';$('retry').hidden=false;}
 }
 $('filters').addEventListener('submit',e=>e.preventDefault());
-for(const id of fields){$(id).addEventListener(id==='q'?'input':'change',()=>{if(id==='city')districts();page=1;render();});}
-$('reset').addEventListener('click',()=>{for(const id of fields)$(id).value=id==='rating'?'0':id==='sort'?(FOOD?'reviews':'name'):'';districts();page=1;render();});
+for(const id of fields){$(id).addEventListener(id==='q'?'input':'change',()=>{if(id==='city')districts();if(id==='type')brands();page=1;render();});}
+$('reset').addEventListener('click',()=>{for(const id of fields)$(id).value=id==='rating'?'0':id==='sort'?(FOOD?'reviews':'name'):'';districts();brands();page=1;render();});
 for(const [id,delta] of [['prev',-1],['next',1]])$(id).addEventListener('click',()=>{page+=delta;render();$('resultsTop').scrollIntoView({behavior:'smooth'});});
 $('retry').addEventListener('click',load);load();
 </script></body></html>
