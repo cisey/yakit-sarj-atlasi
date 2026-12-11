@@ -1,6 +1,6 @@
 // Yakıt ve Şarj Atlası — çevrimdışı önbellek
 const CACHE_PREFIX='yakit-sarj-atlasi-';
-const V=CACHE_PREFIX+'v10';
+const V=CACHE_PREFIX+'v11';
 const SCOPE=new URL(self.registration.scope);
 const KABUK=['./','index.html','hakkinda.html','istasyonlar_yakit.json','manifest.webmanifest','icon-192.png','icon-512.png'];
 const DIS=['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js','https://unpkg.com/leaflet@1.9.4/dist/leaflet.css','https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js','https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css','https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css'];
